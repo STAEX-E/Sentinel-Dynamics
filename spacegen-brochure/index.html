@@ -1,250 +1,166 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>SpaceGen Aviation — School Brochure &amp; 4-Visit Schedule</title><style>
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>SpaceGen Aviation — School Brochure &amp; 8-Day Programme</title><style>
 @page{size:210mm 297mm;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0b1f3a;--ink:#071326;--orange:#ff8a00;--gold:#e0b44c;--sky:#2bb3ff;--teal:#19d3b5;--rose:#ff4d6d;--paper:#f6f8fc}
+:root{--navy:#0b1f3a;--ink:#071326;--orange:#ff8a00;--gold:#e0b44c;--sky:#2bb3ff;--teal:#12c4a6;--rose:#ff4d6d;--paper:#f4f7fc;--olive:#9be15d}
 body{font-family:'Inter',sans-serif;color:#122;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;background:var(--navy);color:#fff}
 .page.light{background:var(--paper);color:#122}
-h1,h2,h3{font-family:'Inter Display','Inter',sans-serif;text-transform:uppercase;letter-spacing:-.01em;font-weight:900;line-height:1}
+h1,h2,h3{text-transform:uppercase;letter-spacing:-.01em;font-weight:900;line-height:1}
 .ph{background-size:cover;background-position:center}
 .tag{display:inline-block;font-size:8.5pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--orange)}
 .foot{position:absolute;left:0;right:0;bottom:0;height:11mm;background:var(--ink);color:#9fb3cf;font-size:7.5pt;letter-spacing:.14em;display:flex;align-items:center;justify-content:space-between;padding:0 12mm;text-transform:uppercase}
 .foot b{color:var(--orange)}
-.logo{height:11mm}
+p{font-size:10pt;line-height:1.55}
+.pad{padding:12mm}
+.band{background:var(--navy);color:#fff;padding:11mm 12mm 8mm}
+.band h2{font-size:27pt;margin-top:2mm}
 /* cover */
-.cover .hero{position:absolute;inset:0 0 85mm 0;background:url(img/cover.jpg) center/cover}
-.cover .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,19,38,.85) 0,rgba(7,19,38,0) 30%,rgba(7,19,38,.55) 58%,var(--navy) 100%)}
-.cover .top{position:absolute;top:10mm;left:12mm;right:12mm;z-index:2;display:flex;justify-content:space-between;align-items:center}
-.cover .pill{border:1px solid var(--gold);color:var(--gold);padding:2mm 4mm;border-radius:20mm;font-size:8pt;font-weight:700;letter-spacing:.15em}
-.cover .title{position:absolute;left:12mm;right:12mm;top:140mm;z-index:2}
-.cover h1{font-size:44pt;color:#fff}
-.cover h1 span{color:var(--orange)}
-.cover .sub{margin-top:5mm;font-size:12.5pt;line-height:1.45;color:#d3dff0;max-width:150mm}
-.cover .strip{position:absolute;left:0;right:0;bottom:0;height:85mm;background:var(--navy);padding:14mm 12mm 0}
-.chips{display:flex;flex-wrap:wrap;gap:2.5mm}
-.chip{padding:2.2mm 4mm;border-radius:20mm;font-size:8.5pt;font-weight:700;color:#071326}
+.cover .hero{position:absolute;inset:0 0 85mm 0;background:url(img2/cover.jpg) center/cover}
+.cover .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,19,38,.8) 0,rgba(7,19,38,0) 24%,rgba(7,19,38,.55) 58%,var(--navy) 100%)}
+.cover .top{position:absolute;top:10mm;left:12mm;z-index:2}
+.cover .title{position:absolute;left:12mm;right:12mm;top:136mm;z-index:2}
+.cover h1{font-size:46pt;color:#fff}.cover h1 span{color:var(--orange)}
+.cover .sub{margin-top:5mm;font-size:12.5pt;line-height:1.45;color:#e1ebf8;max-width:160mm}
+.cover .strip{position:absolute;left:0;right:0;bottom:0;height:85mm;background:var(--navy);padding:13mm 12mm 0}
+.chips{display:flex;flex-wrap:wrap;gap:2.4mm}
+.chip{padding:2.1mm 3.8mm;border-radius:20mm;font-size:8.4pt;font-weight:700;color:#071326}
 .cover .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:7mm}
-.cover .tr{border-radius:3mm;padding:4mm;background:rgba(255,255,255,.07);border-top:3px solid}
+.cover .tr{border-radius:3mm;padding:4mm;background:rgba(255,255,255,.08);border-top:3px solid}
 .cover .tr b{display:block;font-size:11pt}.cover .tr span{font-size:8.5pt;color:#b8c8df}
-/* intro */
-.pad{padding:14mm 12mm}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
 .stat{background:rgba(255,255,255,.08);border-radius:3mm;padding:5mm;text-align:center}
 .stat b{display:block;font-size:26pt;font-weight:900;color:var(--orange)}
 .stat span{font-size:8.5pt;color:#c5d3e8;letter-spacing:.06em;text-transform:uppercase}
-p{font-size:10pt;line-height:1.55}
-/* highlights */
-.hl{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm}
-.card{border-radius:3.5mm;overflow:hidden;background:#fff;color:#122;box-shadow:0 2mm 6mm rgba(11,31,58,.18);display:flex;flex-direction:column}
-.card .im{height:31mm;position:relative}
-.card .im i{position:absolute;left:3mm;top:3mm;color:#fff;font-style:normal;font-weight:900;font-size:8pt;letter-spacing:.12em;padding:1.3mm 3mm;border-radius:10mm}
-.card .tx{padding:3.5mm 4mm 4mm}
-.card h3{font-size:12.5pt;color:var(--navy);margin-bottom:1.6mm}
-.card p{font-size:8.6pt;line-height:1.45;color:#38465c}
-/* spotlight */
-.spot{display:grid;grid-template-columns:1fr 1fr;height:100%}
-.spot .half{position:relative;padding:12mm 10mm;display:flex;flex-direction:column;justify-content:flex-end}
-.spot .half .bg{position:absolute;inset:0;z-index:0}
-.spot .half .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,19,38,.96) 0,rgba(7,19,38,.82) 52%,rgba(7,19,38,.1) 100%)}
-.spot .half>*{position:relative;z-index:1}
-.spot h2{font-size:25pt;margin:2mm 0 3mm}
-.spot ul{list-style:none;margin-top:3mm}
-.spot li{font-size:9pt;line-height:1.4;padding-left:5mm;position:relative;margin-bottom:1.6mm;color:#e3ecf8}
-.spot li:before{content:'';position:absolute;left:0;top:1.6mm;width:2mm;height:2mm;border-radius:50%;background:var(--orange)}
-.big{font-size:60pt;font-weight:900;opacity:.18;position:absolute;top:8mm;right:8mm;z-index:1;line-height:1}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+/* cards */
+.card{border-radius:3.5mm;overflow:hidden;background:#fff;color:#122;box-shadow:0 2mm 6mm rgba(11,31,58,.16);display:flex;flex-direction:column}
+.card .im{position:relative}
+.card .im i{position:absolute;left:3mm;top:3mm;color:#071326;font-style:normal;font-weight:900;font-size:7.6pt;letter-spacing:.12em;padding:1.2mm 2.8mm;border-radius:10mm}
+.card .tx{padding:3mm 4mm 3.6mm}
+.card h3{font-size:11.5pt;color:var(--navy);margin-bottom:1.4mm}
+.card p{font-size:8.3pt;line-height:1.42;color:#38465c}
+/* spotlight rows */
 .vsplit{display:flex;flex-direction:column;height:100%}
-.vsplit .row{flex:1;position:relative;display:flex}
+.vsplit .row{flex:1;position:relative;display:flex;min-height:0}
 .vsplit .row .bg{position:absolute;inset:0}
-.vsplit .row .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,19,38,.95) 0,rgba(7,19,38,.8) 48%,rgba(7,19,38,.05) 100%)}
-.vsplit .row .c{position:relative;z-index:1;padding:13mm 12mm;width:58%;display:flex;flex-direction:column;justify-content:center}
-.vsplit h2{font-size:26pt;margin:2mm 0 3mm}
-.vsplit li{list-style:none;font-size:9.4pt;line-height:1.42;padding-left:5mm;position:relative;margin-bottom:1.8mm;color:#e3ecf8}
-.vsplit li:before{content:'';position:absolute;left:0;top:1.6mm;width:2mm;height:2mm;border-radius:50%;background:var(--orange)}
-.svgbox{position:absolute;right:6mm;top:50%;transform:translateY(-50%);width:84mm}
-/* schedule */
-.sh{padding:11mm 12mm 6mm;display:flex;justify-content:space-between;align-items:flex-end}
-.sh h2{font-size:23pt;color:#fff}
+.vsplit .row .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,19,38,.95) 0,rgba(7,19,38,.78) 46%,rgba(7,19,38,.05) 100%)}
+.vsplit .row .c{position:relative;z-index:1;padding:11mm 12mm;width:60%;display:flex;flex-direction:column;justify-content:center}
+.vsplit h2{font-size:25pt;margin:2mm 0 3mm}
+.vsplit li,.ul li{list-style:none;font-size:9.4pt;line-height:1.42;padding-left:5mm;position:relative;margin-bottom:1.7mm;color:#e3ecf8}
+.vsplit li:before,.ul li:before{content:'';position:absolute;left:0;top:1.6mm;width:2mm;height:2mm;border-radius:50%;background:var(--orange)}
+.inset{position:absolute;z-index:2;right:10mm;top:50%;transform:translateY(-50%);width:62mm;height:44mm;border-radius:3mm;border:1.2mm solid #fff;box-shadow:0 3mm 8mm rgba(0,0,0,.5);background-size:cover;background-position:center}
+/* visit cards (schedule) */
+.sh{padding:11mm 12mm 5mm;display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
+.sh h2{font-size:23pt}
 .sh .g{font-size:10pt;font-weight:800;padding:2mm 4mm;border-radius:20mm;color:#071326}
-.visits{padding:0 12mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm}
-.v{background:#fff;color:#122;border-radius:3mm;overflow:hidden;box-shadow:0 1.5mm 5mm rgba(0,0,0,.3)}
-.v .vh{height:23mm;position:relative;color:#fff;display:flex;align-items:flex-end;padding:3mm 4mm}
-.v .vh:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,19,38,.9),rgba(7,19,38,.15))}
+.visits{padding:6mm 12mm 0;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.v{background:#fff;border-radius:3.5mm;overflow:hidden;box-shadow:0 2mm 6mm rgba(11,31,58,.16);color:#122;border-top:2mm solid var(--ac)}
+.v .vh{height:29mm;position:relative;color:#fff;display:flex;align-items:flex-end;padding:3mm 4mm}
+.v .vh:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,19,38,.92),rgba(7,19,38,.1))}
 .v .vh>*{position:relative;z-index:1}
-.v .vh .n{font-size:26pt;font-weight:900;margin-right:3mm;line-height:1}
-.v .vh h3{font-size:11.5pt;line-height:1.1}.v .vh small{display:block;font-size:7pt;letter-spacing:.1em;color:#ffd9a0;text-transform:uppercase;margin-top:.8mm}
-.v table{width:100%;border-collapse:collapse}
-.v td{font-size:8.8pt;line-height:1.36;padding:2.2mm 3mm;vertical-align:top;border-bottom:1px solid #e8edf5}
-.v td.t{width:16mm;font-weight:800;color:var(--navy);white-space:nowrap;font-variant-numeric:tabular-nums}
-.v td b{color:#a85400}
-.v tr.hi td{background:#fff4e2}
-.v .out{font-size:8.2pt;padding:3mm 3mm;background:#eaf1fb;color:#1e3a5f}
-.legend{margin:3.5mm 12mm 0;display:flex;gap:4mm;font-size:7.6pt;color:#c5d3e8;align-items:center}
-.legend i{display:inline-block;width:3mm;height:3mm;background:#fff4e2;border:1px solid var(--orange);margin-right:1.5mm;vertical-align:middle}
-/* matrix */
+.v .vh .n{font-size:28pt;font-weight:900;margin-right:3mm;line-height:1;color:var(--ac)}
+.v .vh h3{font-size:12pt;line-height:1.1}.v .vh small{display:block;font-size:7pt;letter-spacing:.1em;color:#cfe0f6;text-transform:uppercase;margin-top:1mm}
+.day{padding:3mm 4mm 1mm}
+.day h4{display:inline-block;font-size:7.6pt;letter-spacing:.14em;text-transform:uppercase;font-weight:900;background:var(--ac);color:#071326;padding:1mm 2.6mm;border-radius:10mm;margin-bottom:2mm}
+.day li{list-style:none;font-size:9pt;line-height:1.4;padding-left:4.4mm;position:relative;margin-bottom:1.4mm;color:#26344a}
+.day li:before{content:'';position:absolute;left:0;top:1.5mm;width:1.8mm;height:1.8mm;border-radius:50%;background:var(--ac)}
+.day li b{color:var(--navy)}
+.out{margin:2mm 4mm 4mm;padding:2.6mm 3mm;border-radius:2mm;background:#eef3fb;color:#1e3a5f;font-size:8.6pt}
+/* journey */
+.jr{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm}
+.jc{background:#fff;border-radius:3mm;overflow:hidden;box-shadow:0 2mm 6mm rgba(11,31,58,.16);color:#122}
+.jc .t{background:var(--navy);color:#fff;padding:3mm;text-align:center}
+.jc .t b{font-size:20pt;color:var(--orange);display:block;font-weight:900}
+.jc .t span{font-size:7.6pt;letter-spacing:.1em;text-transform:uppercase}
+.jc .b{padding:3mm}
+.jc .b h5{font-size:7.2pt;letter-spacing:.12em;text-transform:uppercase;color:#a85400;margin:0 0 1mm}
+.jc .b p{font-size:9pt;line-height:1.4;margin-bottom:2.6mm}
 table.m{width:100%;border-collapse:collapse;font-size:8.6pt}
-table.m th{background:var(--navy);color:#fff;padding:2.6mm;text-align:center;font-size:8pt;letter-spacing:.06em}
-table.m th:first-child{text-align:left}
-table.m td{padding:2.5mm;border-bottom:1px solid #dce4f0;text-align:center;background:#fff;color:#122}
-table.m td:first-child{text-align:left;font-weight:800;color:var(--navy)}
-.dot{display:inline-block;min-width:6mm;padding:.8mm 1.6mm;border-radius:10mm;background:var(--orange);color:#071326;font-weight:900;font-size:7.5pt}
-.cta{background:linear-gradient(120deg,var(--orange),#ffb347);color:#071326;border-radius:4mm;padding:7mm;display:flex;justify-content:space-between;align-items:center}
-.cta h2{font-size:20pt;color:#071326}
+table.m th{background:var(--navy);color:#fff;padding:2.4mm;text-align:center;font-size:8pt}
+table.m th:first-child,table.m td:first-child{text-align:left;padding-left:4mm}
+table.m td{padding:2.9mm;border-bottom:1px solid #dce4f0;text-align:center;background:#fff}
+table.m td:first-child{font-weight:800;color:var(--navy)}
+.dot{display:inline-block;min-width:7mm;padding:.8mm 1.8mm;border-radius:10mm;background:var(--orange);color:#071326;font-weight:900;font-size:7.5pt}
+.cta{background:linear-gradient(120deg,var(--orange),#ffb347);color:#071326;border-radius:4mm;padding:6mm 7mm;display:flex;justify-content:space-between;align-items:center}
+.cta h2{font-size:19pt;color:#071326}
 .cta .ph2{font-size:14pt;font-weight:900;white-space:nowrap}
-</style></head><body>
-<section class="page cover">
- <div class="hero"></div>
- <div class="top"><img class="logo" src="img/logo.jpg" style="height:13mm;border-radius:1mm"><span class="pill">SCHOOL PARTNERSHIP BROCHURE</span></div>
- <div class="title">
-  <span class="tag">4 Visits · 3 Programmes · 1 Unforgettable Journey</span>
-  <h1 style="margin-top:3mm">The Sky Is<br><span>Not The Limit.</span></h1>
-  <p class="sub">Flight simulators, rockets, drones, take-home aircraft kits, a near-space balloon satellite mission, a military radar lab and real humanoid robots — brought to your school campus by working pilots and aerospace engineers.</p>
- </div>
- <div class="strip">
-  <div class="chips">
-   <span class="chip" style="background:var(--sky)">✈ Flight Simulator</span>
-   <span class="chip" style="background:var(--orange)">🚀 Rocket Making</span>
-   <span class="chip" style="background:var(--gold)">🧰 Take-Home Kit</span>
-   <span class="chip" style="background:var(--teal)">🛸 Drone Assembly</span>
-   <span class="chip" style="background:#b69cff">🎈 Balloon Satellite</span>
-   <span class="chip" style="background:var(--rose)">📡 Military Radar</span>
-   <span class="chip" style="background:#9be15d">🤖 Humanoid Robots</span>
-  </div>
-  <div class="tracks">
-   <div class="tr" style="border-color:var(--orange)"><b>Junior Aviators</b><span>Grades 6 – 8 · Early Explorer</span></div>
-   <div class="tr" style="border-color:var(--sky)"><b>Aerospace Engineers</b><span>Grades 9 – 12 · Advanced</span></div>
-   <div class="tr" style="border-color:var(--teal)"><b>Aviation &amp; Rocketry Club</b><span>Grades 6 – 12 · Mixed-age teams</span></div>
-  </div>
- </div>
-</section>
-<section class="page">
- <div style="height:66mm;background:url(img/vigo.jpg) center/cover;;position:relative"><div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--navy),rgba(11,31,58,.1))"></div></div>
- <div class="pad" style="padding-top:2mm">
-  <span class="tag">Welcome</span>
-  <h2 style="font-size:27pt;margin:2mm 0 5mm">Learn it. Build it.<br>Then actually <span style="color:var(--orange)">fly it.</span></h2>
-  <div class="grid2">
-   <div><p>Ever wonder if you're neighbours with a pilot or a rocket scientist? SpaceGen Aviation bridges that gap. Our programme doesn't just <i>talk</i> about flight — students experience it first-hand: from building model rockets to flying professional simulators.</p><br>
-   <p>The programme has been implemented in numerous schools across India and internationally, inspiring young minds to aim for the skies and fostering a passion for aviation, rocketry and space.</p></div>
-   <div><p>Led by <b>Captain Vigo</b> — pilot, skydiver, aircraft designer and space enthusiast — and a crew of engineers, every session is hands-on, safe, and tied back to what students learn in class: physics, maths, electronics and design.</p><br>
-   <p>In just <b>four visits</b>, every student builds, tests, launches and flies — and takes home a kit to keep the curiosity going.</p></div>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:8mm">
-   <div class="stat"><b>4</b><span>Campus visits</span></div>
-   <div class="stat"><b>7</b><span>Signature experiences</span></div>
-   <div class="stat"><b>22</b><span>Point curriculum</span></div>
-   <div class="stat"><b>6–12</b><span>Grades covered</span></div>
-  </div>
- </div>
- <div style="position:absolute;left:12mm;right:12mm;bottom:17mm;display:grid;grid-template-columns:1.4fr 1fr;gap:4mm;height:58mm">
-  <div class="ph" style="background:url(img/team.jpg) center/cover;;border-radius:3mm"></div>
-  <div class="ph" style="background:url(img/fieldtrip.jpg) center/cover;;border-radius:3mm"></div>
- </div>
- <div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 02</span></div>
-</section>
-<section class="page light">
- <div style="background:var(--navy);color:#fff;padding:10mm 12mm 7mm"><span class="tag">Signature Experiences</span>
- <h2 style="font-size:28pt;margin-top:2mm">Seven things your students<br>will <span style="color:var(--orange)">never forget</span></h2></div>
- <div style="padding:6mm 12mm 0">
- <div class="hl"><div class="card"><div class="im ph" style="background:url(img/sim3.jpg) center/cover;;background-position:center"><i style="background:var(--sky)">01 · SIMULATOR</i></div>
-    <div class="tx"><h3>Flight Simulator Flying</h3><p>Real glass-cockpit simulators: take off, navigate and land under a pilot instructor, then fly airliner and helicopter scenarios.</p></div></div><div class="card"><div class="im ph" style="background:url(img/rocketfield.jpg) center/cover;;background-position:50% 60%"><i style="background:var(--orange)">02 · ROCKETS</i></div>
-    <div class="tx"><h3>Rocket Making & Launch</h3><p>Build solid-propellant rockets, add parachute recovery, launch on the school ground and calculate altitude with angle tools.</p></div></div><div class="card"><div class="im ph" style="background:url(img/wow3.jpg) center/cover;;background-position:center"><i style="background:var(--gold)">03 · TAKE-HOME KIT</i></div>
-    <div class="tx"><h3>Aircraft Kit Building</h3><p>Assemble a real aircraft kit in class. Finish it, fly it and take it home — the kit is yours to keep.</p></div></div><div class="card"><div class="im ph" style="background:url(img/wow1.jpg) center/cover;;background-position:center"><i style="background:var(--teal)">04 · DRONES</i></div>
-    <div class="tx"><h3>Drone Assembly & Flight</h3><p>Assemble a quadcopter from frame to flight controller, test with a payload and learn drone regulations.</p></div></div><div class="card"><div class="im ph" style="background:url(img/banner.jpg) center/cover;;background-position:center"><i style="background:#b69cff">05 · NEAR SPACE</i></div>
-    <div class="tx"><h3>High-Pressure Balloon Satellite</h3><p>Fill a high-altitude balloon, integrate a satellite payload and track it by GNSS as it rises into the stratosphere.</p></div></div><div class="card"><div class="im ph" style="background:url(img/rafale2.jpg) center/cover;;background-position:center"><i style="background:var(--rose)">06 · RADAR</i></div>
-    <div class="tx"><h3>Military Radar Lab</h3><p>How air-defence radar detects, tracks and identifies aircraft — see a live radar picture and track real targets.</p></div></div></div>
- <div class="card" style="margin-top:4.5mm;flex-direction:row;height:40mm"><div class="ph" style="background:url(img/robot.jpg) center/cover;;width:48%;position:relative"><i style="position:absolute;left:3mm;top:3mm;color:#071326;background:#9be15d;font-style:normal;font-weight:900;font-size:8pt;letter-spacing:.12em;padding:1.3mm 3mm;border-radius:10mm">07 · ROBOTICS</i></div>
- <div class="tx" style="width:52%;display:flex;flex-direction:column;justify-content:center"><h3>Meet the Humanoid Robots</h3><p>Get up close with humanoid robots: how actuators, sensors and AI let a machine walk, see and respond — then program simple motions and discuss the future of robotics in aerospace.</p></div></div></div>
- <div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 03</span></div>
-</section>
-<section class="page"><div class="vsplit">
- <div class="row"><div class="bg" style="background:url(img/helisim.jpg) center/cover;"></div><span class="big" style="color:#fff">01</span>
-  <div class="c"><span class="tag">Spotlight</span><h2>Simulator<br>Flying</h2>
-  <ul><li>Fixed-base glass-cockpit trainers with 3-screen visuals</li><li>Take-off, circuit, approach &amp; landing, step by step</li><li>Airliner &amp; helicopter cockpit scenarios</li><li>Instructor-led rotations, so <b>every student flies</b></li><li>Instruments, navigation and radio basics</li></ul></div></div>
- <div class="row"><div class="bg" style="background:url(img/rocketfield.jpg) center/cover;;background-position:50% 20%"></div>
-  <div class="c"><span class="tag">Spotlight</span><h2>Rocket<br>Making</h2>
-  <ul><li>Build solid-propellant model rockets</li><li>Fins, nose cone, payload bay &amp; <b>parachute recovery</b></li><li>Countdown, launch &amp; recovery under crew supervision</li><li>Measure altitude using angle &amp; distance tools</li><li>Senior grades: multi-stage staging &amp; thrust curves</li></ul></div></div>
- <div class="row"><div class="bg" style="background:url(img/biplanes.jpg) center/cover;;background-position:50% 40%"></div>
-  <div class="c"><span class="tag">Spotlight</span><h2>Fleet &amp; Launch<br>Day Display</h2>
-  <ul><li>Whole-school audience, live crew commentary</li><li>Safety zone, range officer &amp; launch checklist</li><li>Fleet display: rockets, UAVs and RC aircraft</li></ul></div></div>
-</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 04</span></div></section>
-<section class="page"><div class="vsplit">
- <div class="row"><div class="bg" style="background:url(img/wow3.jpg) center/cover;"></div>
-  <div class="c"><span class="tag">Spotlight · Take Home</span><h2>Aircraft Kit<br>Building</h2>
-  <ul><li>Each student receives a <b>take-home aircraft kit</b></li><li>Visit 1: unpack &amp; assemble airframe · Visit 3: finish, balance &amp; trim</li><li>Learn lift, drag, centre of gravity &amp; control surfaces</li><li>Fly it at school — then keep flying at home</li></ul></div></div>
- <div class="row"><div class="bg" style="background:url(img/wow1.jpg) center/cover;"></div>
-  <div class="c"><span class="tag">Spotlight</span><h2>Drone<br>Assembly</h2>
-  <ul><li>Frame, motors, ESCs, flight controller &amp; GPS</li><li>Calibration, safe first flight &amp; payload test</li><li>GPS / GIS / GNSS tracking and navigation</li><li>Drone regulations and responsible flying</li></ul></div></div>
- <div class="row"><div class="bg" style="background:url(img/robot.jpg) center/cover;"></div>
-  <div class="c"><span class="tag" style="color:#9be15d">Spotlight</span><h2>Humanoid<br>Robots</h2>
-  <ul><li>Meet a humanoid robot up close</li><li>Sensors, actuators, balance &amp; AI vision explained</li><li>Program simple movements &amp; gestures</li><li>Robots in space and aviation: inspection, assembly, exploration</li></ul></div></div>
-</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 05</span></div></section>
-<section class="page"><div class="vsplit">
- <div class="row" style="background:linear-gradient(120deg,#0b1f3a,#2b1a6b 70%,#1a0f3c)">
-  <div class="c"><span class="tag" style="color:#b69cff">Spotlight · Near Space</span><h2>High-Pressure<br>Balloon Satellite</h2>
-  <ul><li>Fill and seal a high-altitude balloon with a lift calculation</li><li>Integrate a <b>satellite payload</b>: GNSS tracker, sensors &amp; camera</li><li>Why pressure falls with altitude — and why balloons expand and burst</li><li>Live tracking, data logging and recovery by parachute</li><li>Mission launched with required airspace permissions</li></ul></div>
-  <div class="svgbox" style="width:56mm"><svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="bg1" cx=".35" cy=".3"><stop offset="0" stop-color="#e8dcff"/><stop offset="1" stop-color="#7a5cff"/></radialGradient></defs>
-<g stroke="#cdd9ff" stroke-width=".8" opacity=".8"><line x1="55" y1="118" x2="96" y2="196"/><line x1="145" y1="118" x2="104" y2="196"/><line x1="100" y1="128" x2="100" y2="196"/></g>
-<ellipse cx="100" cy="72" rx="62" ry="68" fill="url(#bg1)"/><ellipse cx="78" cy="48" rx="16" ry="22" fill="#fff" opacity=".35"/>
-<rect x="84" y="196" width="32" height="24" rx="3" fill="#ffb347" stroke="#fff" stroke-width="1.5"/><text x="100" y="212" font-size="8" font-weight="900" text-anchor="middle" fill="#071326">SAT</text>
-<line x1="100" y1="220" x2="100" y2="236" stroke="#fff"/><path d="M82 238 Q100 226 118 238 Z" fill="#ff4d6d"/>
-<g fill="#fff" opacity=".7" font-size="7" font-family="Inter"><text x="150" y="30">30 km+</text><text x="150" y="150">10 km</text></g></svg></div></div>
- <div class="row" style="background:linear-gradient(120deg,#0b1f3a,#07302a 75%,#05231d)">
-  <div class="c"><span class="tag" style="color:#3dff9a">Spotlight · Defence Tech</span><h2>Military<br>Radar Lab</h2>
-  <ul><li>How pulse &amp; Doppler radar detect, range and track aircraft</li><li>Hands-on radar module: measure speed and distance of moving targets</li><li>Stealth, jamming and air-defence concepts, at a student level</li><li>Link to ATC and the defence pathway (NDA / aerospace careers)</li></ul></div>
-  <div class="svgbox" style="width:58mm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="rg"><stop offset="0" stop-color="#0a3d2a"/><stop offset="1" stop-color="#021a10"/></radialGradient>
-<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3dff9a" stop-opacity="0"/><stop offset="1" stop-color="#3dff9a" stop-opacity=".75"/></linearGradient></defs>
-<circle cx="100" cy="100" r="96" fill="url(#rg)" stroke="#3dff9a" stroke-width="2"/>
-<g fill="none" stroke="#3dff9a" stroke-opacity=".5" stroke-width=".8"><circle cx="100" cy="100" r="32"/><circle cx="100" cy="100" r="64"/><line x1="4" y1="100" x2="196" y2="100"/><line x1="100" y1="4" x2="100" y2="196"/></g>
-<path d="M100 100 L100 4 A96 96 0 0 1 176 44 Z" fill="url(#sw)"/><line x1="100" y1="100" x2="176" y2="44" stroke="#9dffc8" stroke-width="1.6"/>
-<g fill="#ff4d6d"><circle cx="138" cy="58" r="4"/><circle cx="64" cy="128" r="3.4"/><circle cx="120" cy="140" r="3"/></g>
-<g fill="none" stroke="#ff4d6d" stroke-width="1"><circle cx="138" cy="58" r="8"/></g>
-<text x="146" y="52" fill="#9dffc8" font-size="7" font-family="Inter" font-weight="700">TGT-01</text></svg></div></div>
- <div class="row"><div class="bg" style="background:url(img/rafale2.jpg) center/cover;"></div>
-  <div class="c"><span class="tag">Context</span><h2>Where It Leads</h2>
-  <ul><li>Air bases, ATC towers and ISRO-style space centre field trips</li><li>Career guidance and defence-exam preparation (optional)</li><li>Guest lectures from industry and university professors</li></ul></div></div>
-</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 06</span></div></section>
-<section class="page"><div class="sh"><div><span class="tag" style="color:var(--orange)">4-Visit Schedule · Grades 6 – 8</span><h2 style="margin-top:2mm">Junior Aviators — Early Explorer</h2></div><span class="g" style="background:var(--orange)">Grades 6 – 8</span></div>
-<p style="padding:0 12mm 5mm;font-size:9pt;color:#c5d3e8">Curiosity-first sessions: assemble, launch and fly, with GPS, parachutes, drones and robots in age-appropriate steps.</p>
-<div class="visits"><div class="v"><div class="vh ph" style="background:url(img/wow2.jpg) center/cover;"><span class="n">1</span><div><h3>Take Off!</h3><small>Aerodynamics + First Flight</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Welcome, safety briefing &amp; Captain Vigo's story</td></tr><tr class=""><td class="t">09:20</td><td>Aerodynamics lab: build balsa gliders &amp; catapult launchers; test lift and drag</td></tr><tr class=""><td class="t">10:30</td><td>Break</td></tr><tr class="hi"><td class="t">10:45</td><td><b>SIMULATOR ROTATION 1</b> — first flight: take-off, level flight &amp; landing in small groups</td></tr><tr class="hi"><td class="t">11:45</td><td><b>TAKE-HOME KIT, PART 1</b> — unpack and assemble the airframe</td></tr><tr class=""><td class="t">12:45</td><td>Mission log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> a glider, a half-built aircraft kit, first flying hours</div></div><div class="v"><div class="vh ph" style="background:url(img/rocketfield.jpg) center/cover;"><span class="n">2</span><div><h3>Rocket Day</h3><small>Thrust, Recovery &amp; Altitude</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>How rockets fly: thrust, weight, stability</td></tr><tr class="hi"><td class="t">09:30</td><td><b>ROCKET MAKING</b> — build solid-propellant rockets, fit parachute recovery</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td>Launch field: countdown, launch, recovery — measure altitude with angle &amp; distance tools</td></tr><tr class="hi"><td class="t">12:10</td><td><b>SIMULATOR ROTATION 2</b> — navigation &amp; approach</td></tr><tr class=""><td class="t">12:50</td><td>Mission log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> a launched rocket, altitude data, simulator hours</div></div><div class="v"><div class="vh ph" style="background:url(img/wow1.jpg) center/cover;"><span class="n">3</span><div><h3>Drones &amp; Robots</h3><small>Build, Track &amp; Meet the Machines</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>GPS, GIS &amp; GNSS: how drones know where they are</td></tr><tr class="hi"><td class="t">09:30</td><td><b>DRONE ASSEMBLY</b> — build and test a quadcopter with payload</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td><b>HUMANOID ROBOTS</b> — meet the robot, sensors &amp; movement demo</td></tr><tr class="hi"><td class="t">11:50</td><td><b>TAKE-HOME KIT, PART 2</b> — finish, balance &amp; trim for flight</td></tr><tr class=""><td class="t">12:40</td><td>Mission log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> a working drone, robot basics, a flight-ready kit</div></div><div class="v"><div class="vh ph" style="background:url(img/banner.jpg) center/cover;"><span class="n">4</span><div><h3>Mission Day</h3><small>Balloon Satellite, Radar &amp; Graduation</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Space missions, satellites &amp; orbits briefing</td></tr><tr class="hi"><td class="t">09:30</td><td><b>HIGH-PRESSURE BALLOON SATELLITE</b> — fill, integrate payload, count down &amp; launch</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td><b>MILITARY RADAR LAB</b> — see aircraft on radar; measure speed &amp; range</td></tr><tr class="hi"><td class="t">11:50</td><td><b>SIMULATOR CHALLENGE</b> — fly the final mission</td></tr><tr class=""><td class="t">12:40</td><td>Certificates &amp; take-home kit flying display</td></tr></table><div class="out"><b>Students leave with:</b> a satellite mission, radar skills, a certificate</div></div></div>
-<div class="legend"><span><i></i>Signature experience</span><span>Each visit: 4 hours · Batches rotate through the simulators so every student flies · Dates agreed with school timetable</span></div>
-<div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 07</span></div></section>
-<section class="page"><div class="sh"><div><span class="tag" style="color:var(--sky)">4-Visit Schedule · Grades 9 – 12</span><h2 style="margin-top:2mm">Aerospace Engineers</h2></div><span class="g" style="background:var(--sky)">Grades 9 – 12</span></div>
-<p style="padding:0 12mm 5mm;font-size:9pt;color:#c5d3e8">Engineering-grade sessions: wind tunnel, multi-stage rockets, UAV avionics, radar and a full mission design project.</p>
-<div class="visits"><div class="v"><div class="vh ph" style="background:url(img/cockpit2.jpg) center/cover;"><span class="n">1</span><div><h3>Design &amp; Aerodynamics</h3><small>Simulation, Wind Tunnel &amp; Flight</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Briefing: engineering design cycle</td></tr><tr class=""><td class="t">09:20</td><td>Design spacecraft &amp; aircraft using drag-and-drop simulation tools</td></tr><tr class="hi"><td class="t">10:15</td><td><b>WIND TUNNEL</b> experiments on aerodynamics</td></tr><tr class=""><td class="t">11:00</td><td>Break</td></tr><tr class="hi"><td class="t">11:15</td><td><b>SIMULATOR ROTATION</b> — take-off, landing &amp; navigation</td></tr><tr class="hi"><td class="t">12:15</td><td><b>TAKE-HOME KIT, PART 1</b> — airframe assembly</td></tr><tr class=""><td class="t">12:50</td><td>Design log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> a tested design, flight hours, a half-built kit</div></div><div class="v"><div class="vh ph" style="background:url(img/rocketfield.jpg) center/cover;"><span class="n">2</span><div><h3>Propulsion &amp; Rocketry</h3><small>Multi-stage Rockets &amp; Recovery</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Propulsion principles &amp; thrust generation</td></tr><tr class="hi"><td class="t">09:40</td><td><b>ROCKET MAKING</b> — multi-stage rockets with recovery systems</td></tr><tr class=""><td class="t">11:00</td><td>Break</td></tr><tr class="hi"><td class="t">11:15</td><td>Launch campaign: stage separation, parachute recovery, data analysis</td></tr><tr class="hi"><td class="t">12:15</td><td><b>SIMULATOR ROTATION</b> — instrument approaches</td></tr><tr class=""><td class="t">12:50</td><td>Debrief</td></tr></table><div class="out"><b>Students leave with:</b> a staged rocket, flight data, instrument flying hours</div></div><div class="v"><div class="vh ph" style="background:url(img/wow1.jpg) center/cover;"><span class="n">3</span><div><h3>UAV, Avionics &amp; Radar</h3><small>Build, Instrument &amp; Detect</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Avionics &amp; instrumentation fundamentals</td></tr><tr class="hi"><td class="t">09:30</td><td><b>DRONE ASSEMBLY</b> — build UAV prototype; drone regulations</td></tr><tr class=""><td class="t">10:50</td><td>Break</td></tr><tr class="hi"><td class="t">11:05</td><td><b>MILITARY RADAR LAB</b> — detect, range &amp; track moving targets</td></tr><tr class="hi"><td class="t">11:55</td><td><b>HUMANOID ROBOTS</b> — control systems &amp; AI vision</td></tr><tr class="hi"><td class="t">12:30</td><td><b>TAKE-HOME KIT, PART 2</b> — finish &amp; trim</td></tr><tr class=""><td class="t">12:55</td><td>Maintenance &amp; pre-flight checks briefing</td></tr></table><div class="out"><b>Students leave with:</b> a flying UAV, radar &amp; avionics knowledge</div></div><div class="v"><div class="vh ph" style="background:url(img/banner.jpg) center/cover;"><span class="n">4</span><div><h3>Mission Control</h3><small>Near-Space Mission &amp; Group Project</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Mission design: satellite &amp; drone operations planning</td></tr><tr class="hi"><td class="t">09:30</td><td><b>HIGH-PRESSURE BALLOON SATELLITE</b> — payload integration, launch &amp; live tracking</td></tr><tr class=""><td class="t">11:00</td><td>Break</td></tr><tr class=""><td class="t">11:15</td><td>Group project: design a Mars Mission or personal aircraft</td></tr><tr class="hi"><td class="t">12:10</td><td><b>SIMULATOR CHECK-RIDE</b> — final assessed flight</td></tr><tr class=""><td class="t">12:45</td><td>Presentations, certificates &amp; kit flying</td></tr></table><div class="out"><b>Students leave with:</b> a mission report, a project presentation, a certificate</div></div></div>
-<div class="legend"><span><i></i>Signature experience</span><span>Each visit: 4 hours · Batches rotate through the simulators so every student flies · Dates agreed with school timetable</span></div>
-<div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 08</span></div></section>
-<section class="page"><div class="sh"><div><span class="tag" style="color:var(--teal)">4-Visit Schedule · Grades 6 – 12</span><h2 style="margin-top:2mm">Aviation &amp; Rocketry Club</h2></div><span class="g" style="background:var(--teal)">Grades 6 – 12</span></div>
-<p style="padding:0 12mm 5mm;font-size:9pt;color:#c5d3e8">A whole-school club format: mixed-age teams where seniors mentor juniors and finish with a school showcase.</p>
-<div class="visits"><div class="v"><div class="vh ph" style="background:url(img/sim3.jpg) center/cover;"><span class="n">1</span><div><h3>Induction &amp; Take-Off</h3><small>Meet the Crew, Fly the Sim</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Club induction, safety &amp; mixed-age team formation</td></tr><tr class=""><td class="t">09:30</td><td>Aerodynamics: gliders and wings</td></tr><tr class=""><td class="t">10:30</td><td>Break</td></tr><tr class="hi"><td class="t">10:45</td><td><b>SIMULATOR ROTATION</b> — every team flies; seniors mentor juniors</td></tr><tr class="hi"><td class="t">11:45</td><td><b>TAKE-HOME KIT, PART 1</b> — team build</td></tr><tr class=""><td class="t">12:45</td><td>Club log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> team identity, first flights, a half-built kit</div></div><div class="v"><div class="vh ph" style="background:url(img/rocketfield.jpg) center/cover;"><span class="n">2</span><div><h3>Rocket Lab</h3><small>Build, Launch, Recover</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Propulsion &amp; stability</td></tr><tr class="hi"><td class="t">09:30</td><td><b>ROCKET MAKING</b> — each team builds a recovery-equipped rocket</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td>Launch field &amp; altitude measurement</td></tr><tr class="hi"><td class="t">12:10</td><td>Simulator rotation 2</td></tr><tr class=""><td class="t">12:50</td><td>Club log &amp; wrap-up</td></tr></table><div class="out"><b>Students leave with:</b> a rocket launch &amp; altitude data</div></div><div class="v"><div class="vh ph" style="background:url(img/robot.jpg) center/cover;"><span class="n">3</span><div><h3>Drones, Robots &amp; Radar</h3><small>The Tech Day</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>GNSS and avionics basics</td></tr><tr class="hi"><td class="t">09:30</td><td><b>DRONE ASSEMBLY</b> — team build &amp; payload test</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td><b>HUMANOID ROBOTS</b> — demo and programming challenge</td></tr><tr class="hi"><td class="t">11:45</td><td><b>MILITARY RADAR LAB</b> — live radar tracking</td></tr><tr class="hi"><td class="t">12:30</td><td><b>TAKE-HOME KIT, PART 2</b> — finish &amp; trim</td></tr></table><div class="out"><b>Students leave with:</b> a drone, robot &amp; radar experience</div></div><div class="v"><div class="vh ph" style="background:url(img/banner.jpg) center/cover;"><span class="n">4</span><div><h3>Showcase Day</h3><small>Balloon Satellite &amp; Exhibition</small></div></div>
-    <table><tr class=""><td class="t">09:00</td><td>Mission briefing &amp; payload integration</td></tr><tr class="hi"><td class="t">09:30</td><td><b>HIGH-PRESSURE BALLOON SATELLITE</b> — countdown &amp; launch</td></tr><tr class=""><td class="t">10:45</td><td>Break</td></tr><tr class="hi"><td class="t">11:00</td><td><b>SIMULATOR CHALLENGE</b> — team relay mission</td></tr><tr class=""><td class="t">11:45</td><td>Exhibition &amp; quiz: parents, teachers &amp; school leaders invited</td></tr><tr class=""><td class="t">12:45</td><td>Awards &amp; certificates</td></tr></table><div class="out"><b>Students leave with:</b> a team trophy, certificates, a showcase</div></div></div>
-<div class="legend"><span><i></i>Signature experience</span><span>Each visit: 4 hours · Batches rotate through the simulators so every student flies · Dates agreed with school timetable</span></div>
-<div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 09</span></div></section>
-<section class="page light">
- <div style="background:var(--navy);color:#fff;padding:12mm 12mm 8mm"><span class="tag">At A Glance</span><h2 style="font-size:26pt;margin-top:2mm">Everything, Across 4 Visits</h2></div>
- <div style="padding:7mm 12mm 0">
- <table class="m"><tr><th>Experience</th><th>Junior Aviators</th><th>Aerospace Engineers</th><th>Club (6–12)</th></tr><tr><td>Flight Simulator</td><td><span class="dot">V1·2·4</span></td><td><span class="dot">V1·2·4</span></td><td><span class="dot">V1·2·4</span></td></tr><tr><td>Rocket Making</td><td><span class="dot">V2</span></td><td><span class="dot">V2</span></td><td><span class="dot">V2</span></td></tr><tr><td>Take-Home Aircraft Kit</td><td><span class="dot">V1·3</span></td><td><span class="dot">V1·3</span></td><td><span class="dot">V1·3</span></td></tr><tr><td>Drone Assembly</td><td><span class="dot">V3</span></td><td><span class="dot">V3</span></td><td><span class="dot">V3</span></td></tr><tr><td>Balloon Satellite</td><td><span class="dot">V4</span></td><td><span class="dot">V4</span></td><td><span class="dot">V4</span></td></tr><tr><td>Military Radar</td><td><span class="dot">V4</span></td><td><span class="dot">V3</span></td><td><span class="dot">V3</span></td></tr><tr><td>Humanoid Robots</td><td><span class="dot">V3</span></td><td><span class="dot">V3</span></td><td><span class="dot">V3</span></td></tr></table>
- <div class="grid2" style="margin-top:7mm;color:#122">
-  <div class="card"><div class="tx"><h3>We Bring</h3><p>Flight simulators · rocket &amp; drone kits · take-home aircraft kits · balloon &amp; payload equipment · radar module · humanoid robot · qualified pilots, engineers and range-safety crew.</p></div></div>
-  <div class="card"><div class="tx"><h3>The School Provides</h3><p>A hall or classroom for simulators, an open ground for launches, power points, student attendance lists and a staff coordinator.</p></div></div>
-  <div class="card"><div class="tx"><h3>Safety First</h3><p>All launches and flights follow a written safety plan, with a marked safety zone, range officer and adult supervision. Balloon, drone and rocket activities are carried out in line with local airspace regulations.</p></div></div>
-  <div class="card"><div class="tx"><h3>Optional Extras</h3><p>Field trips to airports, ATC towers and air bases · guest lectures · online classes · career guidance · defence-exam prep · overseas student interaction.</p></div></div>
- </div>
- <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:7mm">
-  <div class="ph" style="height:27mm;border-radius:3mm;background:url(img/cockpit1.jpg) center/cover;"></div>
-  <div class="ph" style="height:27mm;border-radius:3mm;background:url(img/heli.jpg) center/cover;"></div>
-  <div class="ph" style="height:27mm;border-radius:3mm;background:url(img/maint.jpg) center/cover;;background-position:center 30%"></div></div>
- <div class="cta" style="margin-top:6mm"><div><h2>Book Your School's 4 Visits</h2><p style="color:#3b2a00;margin-top:2mm">Tell us your grades, dates and student numbers — we'll send a tailored quote and calendar.</p></div>
- <div style="text-align:right"><div class="ph2">+91 93929 91904</div><div style="font-weight:800;font-size:10.5pt;margin-top:1mm">+91 79010 92288</div><div style="font-size:9pt;margin-top:1mm">spacegenaviation@gmail.com<br>www.spacegenaviation.com</div></div></div>
- </div>
- <div class="foot"><span><b>SpaceGen Aviation</b> · School Aviation &amp; Aerospace Programme</span><span>www.spacegenaviation.com · 10</span></div>
-</section></body></html>
+.ul{list-style:none}
+</style></head><body><section class="page cover"><div class="hero"></div>
+<div class="top"><img src="img2/logo.jpg" style="height:13mm;border-radius:1mm"></div>
+<div class="title"><span class="tag">8 Days · 3 Programmes · 1 Unforgettable Year</span>
+<h1 style="margin-top:3mm">The Sky Is<br><span>Not The Limit.</span></h1>
+<p class="sub">Flight simulators, rockets, drones, take-home aircraft kits, an airship &amp; balloon satellite mission, a military radar lab, humanoid robots — and the chance to watch the Indian Army's favourite <b>ANIKETRA</b> in action. Brought to your campus by working pilots and aerospace engineers.</p></div>
+<div class="strip"><div class="chips">
+<span class="chip" style="background:var(--sky)">✈ Flight Simulator</span><span class="chip" style="background:var(--orange)">🚀 Rocket Making</span><span class="chip" style="background:var(--gold)">🧰 Take-Home Kit</span><span class="chip" style="background:var(--teal)">🛸 Drone Assembly</span><span class="chip" style="background:#b69cff">🎈 Airship &amp; Balloon Satellite</span><span class="chip" style="background:var(--rose)">📡 Military Radar</span><span class="chip" style="background:var(--olive)">🤖 Humanoid Robots</span><span class="chip" style="background:#fff">🛡 ANIKETRA Live</span></div>
+<div class="tracks"><div class="tr" style="border-color:var(--orange)"><b>Junior Aviators</b><span>Grades 6 – 8 · Early Explorer</span></div><div class="tr" style="border-color:var(--sky)"><b>Aerospace Engineers</b><span>Grades 9 – 12 · Advanced</span></div><div class="tr" style="border-color:var(--teal)"><b>Aviation &amp; Rocketry Club</b><span>Grades 6 – 12 · Mixed-age teams</span></div></div></div></section><section class="page">
+<div style="height:62mm;background:url(img2/vigo.jpg) center/cover;position:relative"><div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--navy),rgba(11,31,58,.1))"></div></div>
+<div class="pad" style="padding-top:2mm"><span class="tag">Welcome</span>
+<h2 style="font-size:27pt;margin:2mm 0 5mm">Learn it. Build it.<br>Then actually <span style="color:var(--orange)">fly it.</span></h2>
+<div class="grid2"><div><p>Ever wonder if you're neighbours with a pilot or a rocket scientist? SpaceGen Aviation bridges that gap. Our programme doesn't just <i>talk</i> about flight — students experience it first-hand: from building model rockets to flying professional simulators.</p><br><p>The programme has been implemented in numerous schools across India and internationally, inspiring young minds to aim for the skies.</p></div>
+<div><p>Led by <b>Captain Vigo</b> — pilot, skydiver, aircraft designer and space enthusiast — and a crew of engineers, every session is hands-on, safe and tied to what students learn in class: physics, maths, electronics and design.</p><br><p>Across <b>8 days</b> in the year — two days per visit, four visits — every student builds, tests, launches and flies, and takes home a kit to keep the curiosity going.</p></div></div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:7mm"><div class="stat"><b>8</b><span>Days of learning</span></div><div class="stat"><b>8</b><span>Signature experiences</span></div><div class="stat"><b>22</b><span>Point curriculum</span></div><div class="stat"><b>∞</b><span>Lifetime online access</span></div></div></div>
+<div style="position:absolute;left:12mm;right:12mm;bottom:17mm;display:grid;grid-template-columns:1.25fr 1fr;gap:4mm;height:78mm">
+<div class="ph" style="background:url(img2/air2.jpg) 50% 40%/cover;border-radius:3mm"></div><div class="ph" style="background:url(img2/air1.jpg) 40% 40%/cover;border-radius:3mm"></div></div>
+<div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 02</span></div></section><section class="page light"><div class="band"><span class="tag">Signature Experiences</span><h2>Eight things your students<br>will <span style="color:var(--orange)">never forget</span></h2></div>
+<div style="padding:6mm 12mm 0"><div style="display:grid;grid-template-columns:1fr 1fr;gap:4.5mm"><div class="card"><div class="im ph" style="background:url(img2/sim3.jpg) center/cover;height:35mm"><i style="background:var(--sky)">01 · SIMULATOR</i></div><div class="tx"><h3>Flight Simulator Flying</h3><p>Glass-cockpit simulators: take off, navigate and land under a pilot instructor.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/rocketmake.jpg) 50% 55%/cover;height:35mm"><i style="background:var(--orange)">02 · ROCKETS</i></div><div class="tx"><h3>Rocket Making &amp; Launch</h3><p>Build rockets with parachute recovery, launch them on your ground and measure altitude.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/wow3.jpg) center/cover;height:35mm"><i style="background:var(--gold)">03 · TAKE-HOME KIT</i></div><div class="tx"><h3>Aircraft Kit Building</h3><p>Assemble a real aircraft kit in class. Finish it, fly it, then take it home to keep.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/quad1.jpg) center/cover;height:35mm"><i style="background:var(--teal)">04 · DRONES</i></div><div class="tx"><h3>Drone Assembly &amp; Flight</h3><p>Build a quadcopter from frame to flight controller, then test it with a payload.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/zep.jpg) 50% 55%/cover;height:35mm"><i style="background:#b69cff">05 · NEAR SPACE</i></div><div class="tx"><h3>Airship &amp; Balloon Satellite</h3><p>Inflate, load a satellite payload and track it by GNSS as it climbs.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/radar.jpg) 50% 60%/cover;height:35mm"><i style="background:var(--rose)">06 · RADAR</i></div><div class="tx"><h3>Military Radar Lab</h3><p>See how radar detects and tracks aircraft with a real field radar set.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/robot.jpg) center/cover;height:35mm"><i style="background:var(--olive)">07 · ROBOTICS</i></div><div class="tx"><h3>Humanoid Robots</h3><p>Meet humanoid robots up close and learn how they sense, balance and move.</p></div></div><div class="card"><div class="im ph" style="background:url(img2/aniketra.jpg) center/cover;height:35mm"><i style="background:#fff">08 · LIVE DEMO</i></div><div class="tx"><h3>Witness ANIKETRA in Action</h3><p>See the Indian Army's favourite ANIKETRA demonstrated live.</p></div></div></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 03</span></div></section><section class="page"><div class="vsplit">
+<div class="row"><div class="bg" style="background:url(img2/helisim.jpg) center/cover"></div><div class="c"><span class="tag">Spotlight 01</span><h2>Simulator<br>Flying</h2><ul class="ul"><li>Fixed-base glass-cockpit trainers with wide-screen visuals</li><li>Take-off, circuit, approach &amp; landing, step by step</li><li>Airliner and helicopter cockpit scenarios</li><li>Instructor-led rotations, so <b>every student flies</b></li></ul></div></div>
+<div class="row"><div class="bg" style="background:url(img2/rocketmake.jpg) 50% 55%/cover"></div><div class="c"><span class="tag">Spotlight 02</span><h2>Rocket<br>Making</h2><ul class="ul"><li>Students build their own rockets: fins, nose cone, payload bay</li><li>Fit <b>parachute recovery</b> systems</li><li>Launch day on your ground, under crew supervision</li><li>Measure altitude with angle &amp; distance tools; senior grades go multi-stage</li></ul></div></div>
+<div class="row"><div class="bg" style="background:url(img2/biplanes.jpg) 50% 40%/cover"></div><div class="c"><span class="tag">Spotlight</span><h2>Fleet &amp; Launch<br>Day Display</h2><ul class="ul"><li>Whole-school audience with live crew commentary</li><li>Rockets, UAVs and RC aircraft on display</li></ul></div></div>
+</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 04</span></div></section><section class="page"><div class="vsplit">
+<div class="row"><div class="bg" style="background:url(img2/wow3.jpg) center/cover"></div><div class="c"><span class="tag">Spotlight 03 · Take Home</span><h2>Aircraft Kit<br>Building</h2><ul class="ul"><li>Every student receives a <b>take-home aircraft kit</b></li><li>Build the airframe in Visit 1; finish, balance &amp; trim in Visit 3</li><li>Learn lift, drag, centre of gravity and control surfaces</li><li>Fly it at school, then keep flying at home</li></ul></div></div>
+<div class="row"><div class="bg" style="background:url(img2/kidsdrone.jpg) center/cover"></div><div class="c"><span class="tag">Spotlight 04</span><h2>Drone Assembly<br>&amp; Flight</h2><ul class="ul"><li>Frame, motors, ESCs, flight controller &amp; GPS</li><li>Calibration, safe first flight and payload tests</li><li>GPS / GIS / GNSS tracking and navigation</li><li>Drone regulations and responsible flying</li></ul></div>
+<div class="inset" style="background-image:url(img2/quad2.jpg)"></div></div>
+<div class="row"><div class="bg" style="background:url(img2/robot.jpg) center/cover"></div><div class="c"><span class="tag" style="color:var(--olive)">Spotlight 07</span><h2>Humanoid<br>Robots</h2><ul class="ul"><li>Meet a humanoid robot up close</li><li>Sensors, actuators, balance &amp; AI vision explained</li><li>Program simple movements and gestures</li><li>Robots in aviation and space: inspection, assembly, exploration</li></ul></div></div>
+</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 05</span></div></section><section class="page"><div class="vsplit">
+<div class="row"><div class="bg" style="background:url(img2/zep.jpg) 50% 55%/cover"></div><div class="c"><span class="tag" style="color:#cdb9ff">Spotlight 05 · Near Space</span><h2>Airship &amp; Balloon<br>Satellite</h2><ul class="ul"><li>Inflate a lighter-than-air craft and work out its lift</li><li>Integrate a <b>satellite payload</b>: GNSS tracker, sensors &amp; camera</li><li>Why pressure falls with altitude, and why balloons expand and burst</li><li>Live tracking, data logging and recovery by parachute</li><li>Flown with the required airspace permissions</li></ul></div></div>
+<div class="row"><div class="bg" style="background:url(img2/radar.jpg) 50% 55%/cover"></div><div class="c"><span class="tag" style="color:#ff9fb2">Spotlight 06 · Defence Tech</span><h2>Military<br>Radar Lab</h2><ul class="ul"><li>How pulse &amp; Doppler radar detect, range and track aircraft</li><li>Set up a field radar and watch targets appear</li><li>Air-defence concepts explained at student level</li><li>Link to air traffic control and aerospace careers</li></ul></div></div>
+<div class="row"><div class="bg" style="background:url(img2/rafale2.jpg) center/cover"></div><div class="c"><span class="tag">Where it leads</span><h2>Real Careers,<br>Real Aircraft</h2><ul class="ul"><li>Field trips to airports, ATC towers and air bases</li><li>Guest lectures from industry and university professors</li><li>Career guidance from working pilots and engineers</li></ul></div></div>
+</div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 06</span></div></section><section class="page"><div style="height:112mm;background:url(img2/aniketra.jpg) 50% 40%/cover;position:relative"><div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--navy) 0,rgba(11,31,58,0) 45%)"></div></div>
+<div class="pad" style="padding-top:0;position:relative;margin-top:-6mm"><span class="tag">Live Demonstration</span>
+<h2 style="font-size:30pt;margin:2mm 0 4mm">Witness <span style="color:var(--orange)">ANIKETRA</span><br>In Action</h2>
+<div class="grid2"><div><p>ANIKETRA is SpaceGen's air-defence and counter-drone system, a favourite of the Indian Army. During the programme, students watch it work live: how a rogue drone is spotted, tracked and handled, and the science of radio, radar and sensors that makes it possible.</p></div>
+<div><ul class="ul"><li>See sensing, tracking and response in real time</li><li>Meet the engineers who design and build it</li><li>Understand how defence technology protects people</li><li>A safe, supervised demonstration on your ground</li></ul></div></div></div>
+<div style="position:absolute;left:12mm;right:12mm;bottom:17mm;display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:42mm 42mm;gap:4mm">
+<div class="ph" style="grid-row:1/3;background:url(img2/army.jpg) 50% 40%/cover;border-radius:3mm"></div><div class="ph" style="background:url(img2/radar.jpg) 40% 60%/cover;border-radius:3mm"></div><div class="ph" style="background:url(img2/cam.jpg) 50% 40%/cover;border-radius:3mm"></div></div>
+<div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 07</span></div></section><section class="page light"><div class="band"><span class="tag">Built By Real Engineers</span><h2>Real aerospace,<br><span style="color:var(--orange)">not just toys</span></h2></div>
+<div style="padding:6mm 12mm 0;display:grid;grid-template-columns:1fr 1fr;gap:4.5mm">
+<div class="card" style="grid-column:1/3"><div class="im ph" style="background:url(img2/vtol.jpg) 50% 50%/cover;height:64mm"><i style="background:var(--sky)">VTOL UAV</i></div><div class="tx"><h3>Drones designed and built by SpaceGen</h3><p>Students meet vertical take-off and landing UAVs developed in-house: the same engineering behind the drones they assemble in class.</p></div></div>
+<div class="card"><div class="im ph" style="background:url(img2/gsurv.jpg) 50% 55%/cover;height:41mm"><i style="background:var(--gold)">SURVEILLANCE</i></div><div class="tx"><h3>Aerial survey aircraft</h3><p>How aircraft carry cameras and sensors to map the land from above.</p></div></div>
+<div class="card"><div class="im ph" style="background:url(img2/cam.jpg) 50% 30%/cover;height:41mm"><i style="background:var(--teal)">PAYLOADS</i></div><div class="tx"><h3>Sensors &amp; payloads</h3><p>Cameras, radios and GPS: what goes inside a modern aerial system.</p></div></div>
+<div class="card"><div class="im ph" style="background:url(img2/air1.jpg) 50% 40%/cover;height:41mm"><i style="background:var(--orange)">LEARNING</i></div><div class="tx"><h3>Hands-on with scale aircraft</h3><p>Captain Vigo walks students around real airliner models, system by system.</p></div></div>
+<div class="card"><div class="im ph" style="background:url(img2/army2.jpg) 50% 40%/cover;height:41mm"><i style="background:#fff">IN THE FIELD</i></div><div class="tx"><h3>Trusted by the services</h3><p>Our engineers demonstrate drone systems to Indian Army officers.</p></div></div></div>
+<div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 08</span></div></section><section class="page light"><div class="band"><span class="tag">Your Year With Us</span><h2>4 visits · 2 days each ·<br><span style="color:var(--orange)">8 days of flight</span></h2></div>
+<div style="padding:7mm 12mm 0"><div class="jr"><div class="jc"><div class="t"><b>Visit 1</b><span>Take Off</span></div><div class="b"><h5>Aerodynamics · First flight</h5><p>Day 1: gliders &amp; first simulator flight</p><p>Day 2: kit build &amp; take-off/landing</p></div></div><div class="jc"><div class="t"><b>Visit 2</b><span>Rocket Days</span></div><div class="b"><h5>Thrust · Recovery · Altitude</h5><p>Day 1: build rockets</p><p>Day 2: launch day &amp; navigation</p></div></div><div class="jc"><div class="t"><b>Visit 3</b><span>Drones &amp; Robots</span></div><div class="b"><h5>Build · Track · Meet</h5><p>Day 1: drone assembly &amp; GNSS</p><p>Day 2: humanoid robots &amp; kit finish</p></div></div><div class="jc"><div class="t"><b>Visit 4</b><span>Mission Days</span></div><div class="b"><h5>Space · Radar · ANIKETRA</h5><p>Day 1: airship &amp; balloon satellite</p><p>Day 2: radar lab, ANIKETRA &amp; graduation</p></div></div></div>
+<div style="display:grid;grid-template-columns:1.1fr 1fr;gap:6mm;margin-top:7mm"><div><table class="m"><tr><th>Experience</th><th>When</th></tr><tr><td>Flight Simulator</td><td><span class="dot">Visit 1 · 2 · 4</span></td></tr><tr><td>Rocket Making</td><td><span class="dot">Visit 2</span></td></tr><tr><td>Take-Home Aircraft Kit</td><td><span class="dot">Visit 1 · 3</span></td></tr><tr><td>Drone Assembly</td><td><span class="dot">Visit 3</span></td></tr><tr><td>Airship &amp; Balloon Satellite</td><td><span class="dot">Visit 4</span></td></tr><tr><td>Military Radar Lab</td><td><span class="dot">Visit 4</span></td></tr><tr><td>Humanoid Robots</td><td><span class="dot">Visit 3</span></td></tr><tr><td>ANIKETRA Live Demo</td><td><span class="dot">Visit 4</span></td></tr></table></div>
+<div style="display:grid;grid-template-rows:1fr 1fr;gap:4mm"><div class="ph" style="background:url(img2/quad1.jpg) center/cover;border-radius:3mm"></div><div class="ph" style="background:url(img2/vtolrocket.jpg) 50% 40%/cover;border-radius:3mm"></div></div></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:6mm"><div class="ph" style="height:50mm;border-radius:3mm;background:url(img2/rocketmake.jpg) 50% 55%/cover"></div><div class="ph" style="height:50mm;border-radius:3mm;background:url(img2/zep.jpg) center/cover"></div><div class="ph" style="height:50mm;border-radius:3mm;background:url(img2/radar.jpg) 50% 60%/cover"></div></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 09</span></div></section><section class="page light"><div style="background:var(--navy)"><div class="sh"><div><span class="tag" style="color:var(--orange)">8-Day Programme · Grades 6 – 8</span><h2 style="margin-top:2mm">Junior Aviators — Early Explorer</h2></div><span class="g" style="background:var(--orange)">Grades 6 – 8</span></div>
+<p style="padding:0 12mm 6mm;font-size:9pt;color:#c5d3e8">Curiosity-first days: assemble, launch and fly, with GPS, parachutes, drones and robots in age-appropriate steps.</p></div><div class="visits"><div class="v" style="--ac:#ff8a00"><div class="vh ph" style="background:url(img2/air1.jpg) 50% 35%/cover"><span class="n">1</span><div><h3>Take Off!</h3><small>Aerodynamics &amp; first flight</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Meet Captain Vigo and the crew; safety briefing</li><li><b>Aerodynamics lab:</b> build balsa gliders and catapult launchers</li><li><b>First simulator flight</b> in small groups</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Take-home kit, part 1:</b> assemble the airframe</li><li>Simulator take-off and landing practice</li><li>Mission log: what we learned</li></ul></div><div class="out"><b>Students leave with:</b> a glider, a half-built aircraft kit, first flying hours</div></div><div class="v" style="--ac:#ff8a00"><div class="vh ph" style="background:url(img2/rocketmake.jpg) 50% 55%/cover"><span class="n">2</span><div><h3>Rocket Days</h3><small>Thrust, recovery &amp; altitude</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>How rockets fly: thrust, weight and stability</li><li><b>Rocket making:</b> build solid-propellant rockets with parachute recovery</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Launch day:</b> countdown, launch and recovery</li><li>Measure altitude with angle &amp; distance tools</li><li>Simulator navigation and approach</li></ul></div><div class="out"><b>Students leave with:</b> a launched rocket, altitude data, more simulator hours</div></div><div class="v" style="--ac:#ff8a00"><div class="vh ph" style="background:url(img2/kidsdrone.jpg) center/cover"><span class="n">3</span><div><h3>Drones &amp; Robots</h3><small>Build, track &amp; meet the machines</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>GPS, GIS and GNSS: how machines know where they are</li><li><b>Drone assembly:</b> build and test a quadcopter with a payload</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Meet the humanoid robots:</b> sensors and movement demo</li><li><b>Take-home kit, part 2:</b> finish, balance and trim for flight</li></ul></div><div class="out"><b>Students leave with:</b> a working drone, robot basics, a flight-ready kit</div></div><div class="v" style="--ac:#ff8a00"><div class="vh ph" style="background:url(img2/zep.jpg) 50% 55%/cover"><span class="n">4</span><div><h3>Mission Days</h3><small>Airship, radar &amp; ANIKETRA</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Space missions, satellites and orbits</li><li><b>Airship &amp; balloon satellite:</b> inflate, load the payload, launch and track</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Military radar lab:</b> see aircraft appear on radar</li><li><b>Witness ANIKETRA in action</b></li><li>Simulator challenge, certificates and kit flying display</li></ul></div><div class="out"><b>Students leave with:</b> a satellite mission, radar skills, a certificate</div></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 10</span></div></section><section class="page light"><div style="background:var(--navy)"><div class="sh"><div><span class="tag" style="color:var(--sky)">8-Day Programme · Grades 9 – 12</span><h2 style="margin-top:2mm">Aerospace Engineers</h2></div><span class="g" style="background:var(--sky)">Grades 9 – 12</span></div>
+<p style="padding:0 12mm 6mm;font-size:9pt;color:#c5d3e8">Engineering-grade days: wind tunnel, multi-stage rockets, UAV avionics, radar and a full mission-design project.</p></div><div class="visits"><div class="v" style="--ac:#2bb3ff"><div class="vh ph" style="background:url(img2/cockpit2.jpg) 50% 30%/cover"><span class="n">1</span><div><h3>Design &amp; Aerodynamics</h3><small>Simulation, wind tunnel &amp; flight</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Design spacecraft and aircraft with drag-and-drop simulation tools</li><li><b>Wind tunnel</b> experiments on aerodynamics</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Simulator rotation:</b> take-off, landing and navigation</li><li><b>Take-home kit, part 1:</b> airframe assembly</li></ul></div><div class="out"><b>Students leave with:</b> a tested design, flight hours, a half-built kit</div></div><div class="v" style="--ac:#2bb3ff"><div class="vh ph" style="background:url(img2/rocketmake.jpg) 50% 55%/cover"><span class="n">2</span><div><h3>Propulsion &amp; Rocketry</h3><small>Multi-stage rockets &amp; recovery</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Propulsion principles and thrust generation</li><li><b>Rocket making:</b> multi-stage rockets with recovery systems</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Launch campaign:</b> stage separation, parachute recovery, data analysis</li><li>Simulator: instrument approaches</li></ul></div><div class="out"><b>Students leave with:</b> a staged rocket, flight data, instrument flying hours</div></div><div class="v" style="--ac:#2bb3ff"><div class="vh ph" style="background:url(img2/quad2.jpg) center/cover"><span class="n">3</span><div><h3>UAV, Avionics &amp; Robots</h3><small>Build, instrument &amp; control</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li><b>Drone assembly:</b> build a UAV prototype</li><li>Avionics and instrumentation fundamentals; drone regulations</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Humanoid robots:</b> control systems and AI vision</li><li><b>Take-home kit, part 2:</b> finish and trim</li><li>Aircraft maintenance and pre-flight checks</li></ul></div><div class="out"><b>Students leave with:</b> a flying UAV, avionics knowledge, a flight-ready kit</div></div><div class="v" style="--ac:#2bb3ff"><div class="vh ph" style="background:url(img2/radar.jpg) 50% 60%/cover"><span class="n">4</span><div><h3>Mission Control</h3><small>Near space, radar &amp; ANIKETRA</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Mission design: satellite and drone operations planning</li><li><b>Airship &amp; balloon satellite:</b> payload integration, launch and live tracking</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Military radar lab:</b> detect, range and track targets</li><li><b>Witness ANIKETRA in action</b></li><li>Group project: a Mars mission or personal aircraft; simulator check-ride; certificates</li></ul></div><div class="out"><b>Students leave with:</b> a mission report, a project presentation, a certificate</div></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 11</span></div></section><section class="page light"><div style="background:var(--navy)"><div class="sh"><div><span class="tag" style="color:var(--teal)">8-Day Programme · Grades 6 – 12</span><h2 style="margin-top:2mm">Aviation &amp; Rocketry Club</h2></div><span class="g" style="background:var(--teal)">Grades 6 – 12</span></div>
+<p style="padding:0 12mm 6mm;font-size:9pt;color:#c5d3e8">A whole-school club format: mixed-age teams where seniors mentor juniors, finishing with a school showcase.</p></div><div class="visits"><div class="v" style="--ac:#12c4a6"><div class="vh ph" style="background:url(img2/sim3.jpg) center/cover"><span class="n">1</span><div><h3>Induction &amp; Take-Off</h3><small>Meet the crew, fly the sim</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Club induction, safety and mixed-age team formation</li><li>Aerodynamics: gliders and wings</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Simulator rotation:</b> every team flies, seniors mentor juniors</li><li><b>Take-home kit, part 1:</b> team build</li></ul></div><div class="out"><b>Students leave with:</b> team identity, first flights, a half-built kit</div></div><div class="v" style="--ac:#12c4a6"><div class="vh ph" style="background:url(img2/rocketmake.jpg) 50% 55%/cover"><span class="n">2</span><div><h3>Rocket Lab</h3><small>Build, launch, recover</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>Propulsion and stability</li><li><b>Rocket making:</b> each team builds a recovery-equipped rocket</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Launch field</b> and altitude measurement</li><li>Simulator rotation 2</li></ul></div><div class="out"><b>Students leave with:</b> a rocket launch and altitude data</div></div><div class="v" style="--ac:#12c4a6"><div class="vh ph" style="background:url(img2/robot.jpg) center/cover"><span class="n">3</span><div><h3>Drones, Robots &amp; Tech</h3><small>The tech days</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li>GNSS and avionics basics</li><li><b>Drone assembly:</b> team build and payload test</li></ul></div><div class="day"><h4>Day 2</h4><ul><li><b>Humanoid robots:</b> demo and programming challenge</li><li><b>Take-home kit, part 2:</b> finish and trim</li></ul></div><div class="out"><b>Students leave with:</b> a drone, robot know-how, a flight-ready kit</div></div><div class="v" style="--ac:#12c4a6"><div class="vh ph" style="background:url(img2/aniketra.jpg) 50% 40%/cover"><span class="n">4</span><div><h3>Showcase Days</h3><small>Airship, radar, ANIKETRA &amp; exhibition</small></div></div>
+<div class="day"><h4>Day 1</h4><ul><li><b>Airship &amp; balloon satellite:</b> payload integration, countdown and launch</li><li><b>Military radar lab</b> and <b>ANIKETRA live demo</b></li></ul></div><div class="day"><h4>Day 2</h4><ul><li>Simulator team relay mission</li><li>Exhibition and quiz: parents, teachers and school leaders invited</li><li>Awards and certificates</li></ul></div><div class="out"><b>Students leave with:</b> a team trophy, certificates, a showcase</div></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 12</span></div></section><section class="page"><div style="height:98mm;background:url(img2/cockpit1.jpg) 50% 40%/cover;position:relative"><div style="position:absolute;inset:0;background:linear-gradient(0deg,var(--navy) 0,rgba(11,31,58,.15) 70%)"></div>
+<div style="position:absolute;left:12mm;right:12mm;bottom:6mm"><span class="tag">After The 8 Days</span><h2 style="font-size:30pt;margin-top:2mm">The learning<br><span style="color:var(--orange)">never stops</span></h2></div></div>
+<div class="pad" style="padding-top:4mm"><div class="grid2"><div><p style="font-size:11pt"><b>Lifelong online access</b> to our Aviation, Aerospace and Defence course — learn at your own pace, any time, from anywhere.</p><br>
+<p>Our course is trusted by many students across the world on <b>Udemy</b>, one of the most popular online learning platforms. Your child's curiosity doesn't end when the visits do.</p></div>
+<div><ul class="ul"><li><b>Lifetime access</b> — revisit lessons whenever you like</li><li>Aviation, Aerospace &amp; Defence in one course</li><li>Watch on phone, tablet or laptop</li><li>Perfect to prepare before each visit, and to revise after</li></ul></div></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:8mm"><div class="stat"><b>🎓</b><span>Learn at your pace</span></div><div class="stat"><b>🌍</b><span>Students worldwide</span></div><div class="stat"><b>♾</b><span>Lifetime access</span></div></div></div>
+<div style="position:absolute;left:12mm;right:12mm;bottom:17mm;display:grid;grid-template-columns:1fr 1fr;gap:4mm;height:70mm"><div class="ph" style="background:url(img2/cockpit2.jpg) 50% 25%/cover;border-radius:3mm"></div><div class="ph" style="background:url(img2/heli.jpg) center/cover;border-radius:3mm"></div></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 13</span></div></section><section class="page light"><div class="band"><span class="tag">Everything In One Programme</span><h2>These activities<br>are <span style="color:var(--orange)">included</span></h2></div>
+<div style="padding:6mm 12mm 0"><div class="grid2" style="gap:4.5mm">
+<div class="card"><div class="tx"><h3>Included Activities</h3><p>Field trips to airports, ATC towers and air bases · guest lectures · online classes · career guidance · overseas student interaction · workshops, exhibitions, events and quizzes.</p></div></div>
+<div class="card"><div class="tx"><h3>We Bring</h3><p>Flight simulators · rocket and drone kits · take-home aircraft kits · airship, balloon and payload equipment · radar equipment · humanoid robot · ANIKETRA demonstration · pilots, engineers and range-safety crew.</p></div></div>
+<div class="card"><div class="tx"><h3>The School Provides</h3><p>A hall or classroom for simulators, an open ground for launches, power points, student attendance lists and a staff coordinator.</p></div></div>
+<div class="card"><div class="tx"><h3>Safety First</h3><p>Every launch and flight follows a written safety plan with a marked safety zone, range officer and adult supervision, and complies with local airspace regulations.</p></div></div></div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:6mm"><div class="ph" style="height:62mm;border-radius:3mm;background:url(img2/quad2.jpg) center/cover"></div><div class="ph" style="height:62mm;border-radius:3mm;background:url(img2/air3.jpg) 50% 40%/cover"></div><div class="ph" style="height:62mm;border-radius:3mm;background:url(img2/vtolnose.jpg) center/cover"></div></div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:6mm"><div class="stat" style="background:var(--navy)"><b style="font-size:18pt">Hands-on</b><span>Build · launch · fly</span></div><div class="stat" style="background:var(--navy)"><b style="font-size:18pt">Safe</b><span>Supervised &amp; planned</span></div><div class="stat" style="background:var(--navy)"><b style="font-size:18pt">Curriculum</b><span>Linked to class</span></div><div class="stat" style="background:var(--navy)"><b style="font-size:18pt">Lifetime</b><span>Online access</span></div></div>
+<div class="cta" style="margin-top:6mm"><div><h2>Book Your School's 8 Days</h2><p style="color:#3b2a00;margin-top:2mm">Tell us your grades, dates and student numbers — we'll send a tailored quote and calendar.</p></div>
+<div style="text-align:right"><div class="ph2">+91 93929 91904</div><div style="font-weight:800;font-size:10.5pt;margin-top:1mm">+91 79010 92288</div><div style="font-size:9pt;margin-top:1mm">spacegenaviation@gmail.com<br>www.spacegenaviation.com</div></div></div>
+<p style="font-size:6.8pt;color:#6b7a90;margin-top:3.5mm;line-height:1.4">Photo credits: rocket-making photo, US Space Force (public domain); airship photo "Friedrichshafen, Zeppelin 2026" via Wikimedia Commons, CC BY-SA 4.0. All other images courtesy of SpaceGen Aviation.</p></div><div class="foot"><span><b>SpaceGen Aviation</b> · School Programme</span><span>www.spacegenaviation.com · 14</span></div></section></body></html>
