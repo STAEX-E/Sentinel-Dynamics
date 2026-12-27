@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AIRAVAT – Heavy-Lift Autonomous Aerial Logistics Platform | SpaceGen Aviation</title>
+<style>
+@font-face{font-family:"Montserrat";src:url("assets/Montserrat.ttf");font-weight:100 900;font-style:normal}
+@font-face{font-family:"Montserrat";src:url("assets/Montserrat-Italic.ttf");font-weight:100 900;font-style:italic}
+@font-face{font-family:"Open Sans";src:url("assets/OpenSans.ttf");font-weight:300 800;font-style:normal}
+:root{--o:#F47A20;--c:#00C2F3;--teal:#14A6BD;--lt:#DDF6FB;--ink:#111;--mut:#555}
+@page{size:210mm 297mm;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:"Open Sans",sans-serif;color:var(--ink);font-size:11.2px;line-height:1.5}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:0 32px}
+.page:last-child{page-break-after:auto}
+.hdr{height:92px;display:flex;justify-content:space-between;align-items:flex-start;padding-top:26px}
+.sysid{font-size:10.5px;border-left:1px solid #777;border-top:1px solid #777;padding:6px 0 0 8px;letter-spacing:.2px;margin-left:-14px}
+.logo{height:46px}
+.ftr{position:absolute;left:32px;bottom:20px;font-size:9.5px;color:#9db1c4;display:flex;align-items:center;gap:6px}
+.ftr i{display:inline-flex;width:15px;height:15px;border:1px solid #bcd;border-radius:50%;align-items:center;justify-content:center;font-style:normal;font-size:9px}
+h2.sec{font-family:Montserrat;font-weight:800;font-size:34px;letter-spacing:-.5px;line-height:1.1;text-transform:uppercase}
+h2.sec b{color:var(--o)} h2.sec.c b{color:var(--c)}
+.sub{color:#333;margin:4px 0 14px;font-size:11.5px}
+.right{text-align:right}
+/* cards */
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{border:1px solid rgba(244,122,32,.45);border-radius:9px;padding:11px 12px 11px 16px;position:relative;background:#fff}
+.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:9px 0 0 9px;background:var(--o)}
+.card.cy{border-color:rgba(0,194,243,.55)} .card.cy:before{background:var(--c)}
+.card small{display:block;font-size:8.5px;letter-spacing:.6px;text-transform:uppercase;color:#444}
+.card h4{font-family:Montserrat;font-weight:700;font-size:12px;margin:3px 0 3px}
+.card p{font-size:10.4px;color:#333;line-height:1.45}
+/* cover */
+.title{font-family:Montserrat;font-weight:800;font-size:150px;letter-spacing:-6px;line-height:.9;margin-top:6px}
+.kick{font-size:19px;margin-top:22px;letter-spacing:.2px}
+.tag{font-family:Montserrat;font-style:italic;color:var(--o);font-size:21px;font-weight:500;margin-top:14px}
+.tag2{font-style:italic;font-size:15px;margin-top:6px;font-family:Montserrat;font-weight:500}
+.hero{margin-top:22px;border-radius:14px;overflow:hidden;position:relative;height:356px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.hero .badge{position:absolute;left:14px;bottom:14px;background:rgba(17,17,17,.82);color:#fff;border-radius:8px;padding:8px 14px;font-family:Montserrat;font-weight:700;font-size:11px;letter-spacing:.4px}
+.hero .badge b{color:var(--o);font-size:20px;vertical-align:-2px}
+.hero .badge2{left:auto;right:14px}
+.lead{margin:22px 0 16px;font-size:12.4px;line-height:1.6;max-width:700px}
+/* capabilities */
+.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cap{border:1px solid rgba(244,122,32,.5);border-radius:10px;padding:14px 16px;height:170px}
+.cap.cy{border-color:rgba(0,194,243,.6)}
+.cap svg{width:46px;height:46px;margin-bottom:8px}
+.cap h4{font-family:Montserrat;font-weight:700;font-size:13.5px;line-height:1.25;margin-bottom:5px}
+.cap p{font-size:10.6px;color:#333}
+/* specs */
+.specwrap{display:grid;grid-template-columns:225px 1fr;gap:16px;margin-top:6px;align-items:stretch}
+.metrics{border:1px solid rgba(244,122,32,.45);border-radius:10px;padding:16px 16px 16px 20px;position:relative}
+.metrics:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--o);border-radius:10px 0 0 10px}
+.metrics small{font-family:Montserrat;font-weight:700;font-size:9px;letter-spacing:.5px}
+.metrics h3{font-family:Montserrat;font-weight:700;font-size:21px;line-height:1.2;margin:6px 0 8px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #eee;margin-top:6px}
+.kpi{padding:10px 4px;text-align:center;border-bottom:1px solid #eee}
+.kpi:nth-child(odd){border-right:1px solid #eee}
+.kpi b{display:block;font-family:Montserrat;font-weight:700;font-size:12px;color:var(--o);line-height:1.15}
+.kpi span{font-size:9.5px;letter-spacing:.3px;text-transform:uppercase}
+.pill{display:flex;align-items:center;margin:11px 0;gap:0}
+.pill .l,.pill .r{width:58px;height:58px;border-radius:50%;border:5px solid;display:flex;align-items:center;justify-content:center;font-family:Montserrat;font-weight:700;font-size:15px;background:#fff;flex:none}
+.pill .bar{flex:1;height:30px;margin:0 -10px;z-index:0}
+.pill .txt{width:150px;font-size:9.5px;color:#444;line-height:1.35}
+.pill .txt b{display:block;font-family:Montserrat;font-size:13px;margin-bottom:1px}
+/* endurance chart */
+.chart{border:1px solid #e4eef2;border-radius:12px;padding:16px 16px 12px;margin-top:0;background:linear-gradient(180deg,#fbfeff,#fff)}
+.chart h3{font-family:Montserrat;font-weight:800;font-size:17px;text-transform:uppercase}
+.chart h3 b{color:var(--o)}
+.chart .note{font-size:9.6px;color:#555;margin:2px 0 10px}
+.row{display:grid;grid-template-columns:50px 1fr 72px;align-items:center;gap:8px;height:36px}
+.row .k{font-family:Montserrat;font-weight:800;font-size:12px}
+.row .k small{font-size:9px;font-weight:600;color:#555}
+.track{position:relative;height:20px;background:repeating-linear-gradient(90deg,#f1f5f7 0,#f1f5f7 calc(100%/7 - 1px),#fff calc(100%/7 - 1px),#fff calc(100%/7));border-radius:10px}
+.fill{position:absolute;top:0;height:20px;border-radius:10px;background:linear-gradient(90deg,#ffa05a,var(--o))}
+.fill.rated{background:linear-gradient(90deg,#00c2f3,#14A6BD)}
+.row .v{font-family:Montserrat;font-weight:700;font-size:10.5px;text-align:right}
+.axis{display:grid;grid-template-columns:50px 1fr 72px;gap:8px;font-size:9px;color:#666}
+.axis div:nth-child(2){display:flex;justify-content:space-between}
+.rated-tag{display:inline-block;background:var(--teal);color:#fff;border-radius:20px;padding:1px 8px;font-size:8.5px;font-weight:700;letter-spacing:.4px;margin-left:6px;vertical-align:2px}
+/* banner */
+.banner{border:1px solid rgba(244,122,32,.5);border-radius:10px;padding:14px 20px;display:grid;grid-template-columns:150px 1fr 1fr;gap:18px;align-items:center;margin-top:18px}
+.banner .nm{font-family:Montserrat;font-weight:800;font-size:30px;letter-spacing:-1px}
+.banner .m{font-size:10.6px;border-left:1px solid #f3c9a7;padding-left:16px;line-height:1.45}
+.banner ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;font-size:9.6px;font-weight:600;text-transform:uppercase;letter-spacing:.3px}
+.banner li:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--o);margin-right:6px}
+/* payload page */
+.box{border:1px solid rgba(0,194,243,.6);border-radius:9px;padding:8px 12px 8px 18px;margin-bottom:9px;position:relative;background:#fff}
+.box:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c);border-radius:9px 0 0 9px}
+.box h4{font-family:Montserrat;font-weight:700;font-size:13.5px;margin-bottom:6px}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}
+.ck.one{grid-template-columns:1fr}
+.ck div{display:flex;gap:6px;font-size:9.8px;line-height:1.35;align-items:flex-start}
+.ck svg{flex:none;width:17px;height:17px;margin-top:1px}
+.ptop{display:grid;grid-template-columns:1fr 296px;gap:16px;margin-top:2px;align-items:start}
+.gim{border-radius:16px;overflow:hidden;box-shadow:6px 6px 0 #bdd0e6}
+.gim img{width:100%;height:auto;display:block}
+table.t{width:100%;border-collapse:collapse;margin-top:12px;font-size:10px;text-align:center}
+table.t caption{background:var(--teal);color:#fff;font-family:Montserrat;font-weight:700;font-size:13px;padding:8px}
+table.t th{background:var(--lt);font-family:Montserrat;font-weight:700;font-size:11.4px;padding:6px 6px;border:1px solid #e1eef2}
+table.t td{padding:5px 6px;border:1px solid #e6eef1}
+/* link section */
+.link{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.sect{border:1.5px solid var(--o);border-radius:10px;overflow:hidden}
+.sect .b{}
+.sect .h{background:var(--o);color:#fff;padding:8px 14px;display:flex;gap:10px;align-items:center}
+.sect .h small{display:block;font-size:8.5px;letter-spacing:.5px;opacity:.95}
+.sect .h b{font-family:Montserrat;font-weight:700;font-size:12.5px;letter-spacing:.3px;text-transform:uppercase}
+.sect .h svg{width:28px;height:28px;flex:none}
+.sect .b{padding:10px 14px;min-height:96px}
+.big{font-family:Montserrat;font-weight:700;font-size:21px;line-height:1.05;margin:2px 0 3px}
+.big em{font-style:normal;font-size:11px;font-weight:700}
+.lab{font-size:10.4px;color:#333;margin-top:7px}
+.num{display:flex;gap:9px;margin-bottom:8px}
+.num > b{font-family:Montserrat;font-weight:700;font-size:12.5px}
+.num div{font-size:10px;line-height:1.35;color:#333}
+.num div b{display:block;font-family:Montserrat;font-size:11.4px;color:#111}
+/* use-case pages */
+.ug{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.uc{border:1px solid rgba(244,122,32,.5);border-radius:11px;padding:13px 15px 12px;position:relative;overflow:hidden}
+.uc.cy{border-color:rgba(0,194,243,.6)}
+.uc .n{position:absolute;right:10px;top:-2px;font-family:Montserrat;font-weight:800;font-size:54px;color:#f4f4f4;line-height:1}
+.uc h4{font-family:Montserrat;font-weight:700;font-size:13.2px;line-height:1.25;margin:0 0 7px;position:relative;padding-right:42px;min-height:34px}
+.uc h4 span{display:block;font-size:9px;color:var(--o);letter-spacing:.8px;margin-bottom:2px}
+.uc.cy h4 span{color:var(--teal)}
+.uc ul{list-style:none;position:relative}
+.uc li{font-size:10.4px;padding-left:15px;position:relative;margin-bottom:4px;line-height:1.38}
+.uc li:before{content:"";position:absolute;left:1px;top:5px;width:6px;height:6px;border-radius:2px;background:var(--o);transform:rotate(45deg)}
+.uc.cy li:before{background:var(--c)}
+.note-box{margin-top:14px;border-left:5px solid var(--o);background:#fff6ee;padding:10px 14px;font-size:10.4px;border-radius:0 8px 8px 0}
+.strip{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px;margin-top:14px}
+.strip div{height:var(--h,205px);border-radius:12px;overflow:hidden;box-shadow:0 5px 14px rgba(0,0,0,.15)}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+/* contact */
+.contact{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-bottom:30px}
+.contact .logo2{height:62px;margin-bottom:60px}
+.contact .bar{width:56px;height:3px;background:var(--o);margin-bottom:34px}
+.contact .cu{font-family:Montserrat;font-weight:700;color:var(--o);font-size:20px;letter-spacing:.2px;margin-bottom:34px}
+.contact h1{font-family:Montserrat;font-weight:700;font-size:33px;line-height:1.28;max-width:600px;margin-bottom:26px}
+.contact p{font-family:Montserrat;font-size:20px;margin:11px 0;font-weight:400}
+.contact p.web{color:var(--o)}
+.contact .pr{margin-top:46px;font-size:11.5px;color:#666;font-family:Montserrat}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 : COVER ============ -->
+<section class="page">
+  <div class="hdr"><div class="sysid">SYS-ID AIRAVAT-01 | CLASS UAS-HEAVY LIFT | REV 1.0</div><img class="logo" src="assets/logo.png" alt="SpaceGen Aviation"></div>
+  <div style="font-size:17px;letter-spacing:.3px;margin-top:2px">HEAVY-LIFT AUTONOMOUS AERIAL LOGISTICS PLATFORM</div>
+  <div class="title">AIRAVAT</div>
+  <div class="tag">"Lift More. Reach Further. Deliver Always."</div>
+  <div class="tag2" style="color:#111">120 kg Payload · 40 Min Operation · Autonomous VTOL Logistics</div>
+  <div class="hero">
+    <img src="assets/airavat.jpg" alt="AIRAVAT heavy-lift UAV carrying a 120 kg payload container">
+    <div class="badge"><b>120 KG</b>&nbsp; PAYLOAD</div>
+    <div class="badge badge2"><b>40 MIN</b>&nbsp; AT FULL LOAD</div>
+  </div>
+  <div class="lead"><h2 class="sec" style="font-size:34px;margin-bottom:8px">SYSTEM <b class="cy" style="color:var(--c)">OVERVIEW</b></h2>
+    AIRAVAT is a heavy-lift, autonomous multirotor VTOL aerial logistics system built to move up to <b>120 kg</b> of cargo to places that roads, vehicles and porters cannot easily reach. A rugged coaxial multirotor airframe, a modular under-slung cargo bay and an encrypted data link give military, disaster-response and industrial users a dependable air bridge, from high-altitude posts to remote work sites.</div>
+  <div class="cards4">
+    <div class="card cy"><small>Platform solution</small><h4>Complete UAV + GCS</h4><p>Integrated airborne heavy-lift platform and ground control segment.</p></div>
+    <div class="card"><small>Heavy lift</small><h4>120 kg Payload</h4><p>Carries bulk supplies, equipment and medical cargo in a single sortie.</p></div>
+    <div class="card"><small>Flight dynamics</small><h4>Autonomous Flight</h4><p>Pre-programmed waypoint missions with real-time adaptive control.</p></div>
+    <div class="card cy"><small>Versatility</small><h4>Day &amp; Night Capability</h4><p>EO/IR sensing for situational awareness in low-light conditions.</p></div>
+  </div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+
+<!-- ============ PAGE 2 : CAPABILITIES + SPECS ============ -->
+<section class="page">
+  <div class="hdr"><div class="sysid">SYS-ID AIRAVAT-01 | CLASS UAS-HEAVY LIFT | REV 1.0</div><img class="logo" src="assets/logo.png" alt="SpaceGen Aviation"></div>
+  <h2 class="sec right" style="margin-top:0">CORE <b>CAPABILITIES</b></h2>
+  <div class="sub right">Six engineered capabilities define the operational envelope of the platform.</div>
+  <div class="caps">
+    <div class="cap">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18h24l4 22H8z"/><path d="M19 18a5 5 0 0 1 10 0"/><text x="24" y="35" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="10" fill="#F47A20" stroke="none">KG</text></svg>
+      <h4>120 kg Heavy-Lift Payload</h4><p>Moves bulk cargo, equipment and supplies that would otherwise need several sorties or ground convoys.</p></div>
+    <div class="cap cy">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="5"/><path d="M24 4v10M20 8l4-4 4 4M24 44V34M20 40l4 4 4-4"/><circle cx="8" cy="24" r="3"/><circle cx="40" cy="24" r="3"/><path d="M11 24h8M29 24h8"/></svg>
+      <h4>Vertical Take-Off &amp; Landing</h4><p>No runway required. Operates from confined helipads, hill-top posts and unprepared terrain.</p></div>
+    <div class="cap">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="38" r="4"/><circle cx="38" cy="10" r="4"/><path d="M14 38h12a7 7 0 0 0 0-14h-6a7 7 0 0 1 0-14h14" stroke-dasharray="4 4"/></svg>
+      <h4>Fully Autonomous Mission Execution</h4><p>Programmed waypoint flight with automatic cargo run, delivery and recovery to base.</p></div>
+    <div class="cap cy">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30a22 22 0 0 1 32 0M14 36a14 14 0 0 1 20 0M20 41a6 6 0 0 1 8 0"/><circle cx="24" cy="46" r="1" fill="#F47A20"/></svg>
+      <h4>Real-Time Telemetry &amp; Video</h4><p>Live downlink of flight data plus EO and IR video to the Ground Control Station.</p></div>
+    <div class="cap">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="21" width="28" height="20" rx="4"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><circle cx="24" cy="31" r="3"/><path d="M24 34v3"/></svg>
+      <h4>AES-256 Secure Data Link</h4><p>Encrypted uplink/downlink with frequency hopping, resistant to interception and jamming.</p></div>
+    <div class="cap cy">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#F47A20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="11"/><path d="M13 24h22M24 13c-5 6-5 16 0 22M24 13c5 6 5 16 0 22"/><path d="M5 9l6 6M43 9l-6 6" /></svg>
+      <h4>GNSS + INS Navigation</h4><p>Dual-source positioning with inertial fallback to maintain mission continuity if GNSS degrades.</p></div>
+  </div>
+
+  <h2 class="sec" style="margin-top:22px;font-size:32px">TECHNICAL <b class="cy" style="color:var(--c)">SPECIFICATIONS</b></h2>
+  <div class="sub">Payload-endurance envelope of the AIRAVAT heavy-lift airframe.</div>
+
+  <div class="specwrap">
+    <div class="metrics">
+      <small>OPERATIONAL METRICS</small>
+      <h3>Built For The Heavy Load</h3>
+      <div class="kpis">
+        <div class="kpi"><b>40 MIN</b><span>Endurance @120 kg</span></div>
+        <div class="kpi"><b>120 KG</b><span>Max Payload</span></div>
+        <div class="kpi"><b>UP TO 65 MIN</b><span>@ 60 kg Payload</span></div>
+        <div class="kpi"><b>AES-256</b><span>Secure Link</span></div>
+        <div class="kpi"><b>EO + IR</b><span>Day / Night Sensor</span></div>
+        <div class="kpi"><b>VTOL</b><span>No Runway</span></div>
+      </div>
+    </div>
+    <div class="chart">
+    <h3>Endurance <b>vs Payload</b></h3>
+    <div class="note">Indicative flight time by payload. Actual endurance varies with payload, density altitude, temperature and wind.</div>
+    <div class="row"><div class="k">120 kg</div><div class="track"><div class="fill rated" style="left:calc(40/70*100% - 6px);width:12px"></div></div><div class="v">40 min </div></div>
+    <div class="row"><div class="k">100 kg</div><div class="track"><div class="fill" style="left:calc(44/70*100%);width:calc(4/70*100%)"></div></div><div class="v">44–48 min</div></div>
+    <div class="row"><div class="k">80 kg</div><div class="track"><div class="fill" style="left:calc(49/70*100%);width:calc(6/70*100%)"></div></div><div class="v">49–55 min</div></div>
+    <div class="row"><div class="k">60 kg</div><div class="track"><div class="fill" style="left:calc(55/70*100%);width:calc(10/70*100%)"></div></div><div class="v">55–65 min</div></div>
+    <div class="axis"><div></div><div><span>0</span><span>10</span><span>20</span><span>30</span><span>40</span><span>50</span><span>60</span><span>70 min</span></div><div></div></div>
+  </div>
+  </div>
+    <div class="banner" style="margin-top:22px"><div class="nm">AIRAVAT</div><div class="m">HEAVY LIFT MEETS PRECISION.<br>MISSION DELIVERED. EVERY TIME.</div><ul><li>120 kg payload</li><li>40 min at full load</li><li>EO / IR sensing</li><li>AES-256 secure link</li></ul></div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+
+<!-- ============ PAGE 3 : PAYLOAD & SENSORS + DATA LINK ============ -->
+<section class="page">
+  <div class="hdr"><div class="sysid">SYS-ID AIRAVAT-01 | CLASS UAS-HEAVY LIFT | REV 1.0</div><img class="logo" src="assets/logo.png" alt="SpaceGen Aviation"></div>
+  <h2 class="sec" style="margin-top:0">PAYLOAD &amp; <b>SENSOR SUITE</b></h2>
+  <div class="sub">Heavy-lift cargo bay with a gimbal-stabilized EO/IR sensor stack for day, night and ranging operations.</div>
+  <div class="ptop">
+    <div>
+      <div class="box"><h4>Cargo Payload Bay</h4><div class="ck">
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 120 kg payload capacity</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Rugged under-slung cargo container</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Supports validated temperature-controlled medical cargo</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Mission-specific payload fits on request</div>
+      </div></div>
+      <div class="box"><h4>Electro-Optical Payload</h4><div class="ck">
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>High-definition 1280 x 720 px resolution or higher</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Full freedom: 360-degree pan and 90-degree tilt coverage</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Continuous 30x optical zoom for long-range target tracking</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Highly active gyroscope gimbal stabilization</div>
+      </div></div>
+      <div class="box"><h4>Thermal Imaging Payload</h4><div class="ck">
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Long-wave infrared, 640 x 480 px sensor core or higher</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Uncapped day / night thermal signature operations</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Wide spectral range coverage: 8-14 micrometers/microns</div>
+      </div></div>
+      <div class="box" style="margin-bottom:0"><h4>Laser Range Finder (LRF)</h4><div class="ck one">
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Operational acquisition range: 5m - 2000m</div>
+        <div><svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="#00C2F3" stroke-width="1.6"/><path d="M5.5 10.3l3 3 6-6.2" stroke="#00C2F3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Instant, accurate coordinate pin-pointing and geo-location calculation</div>
+      </div></div>
+    </div>
+    <div class="gim"><img src="assets/eoir-gimbal.jpg" alt="EO/IR gimbal"></div>
+  </div>
+
+  <table class="t">
+    <caption>AIRAVAT UAV Payload &amp; Sensor System</caption>
+    <tr><th>Feature</th><th>EO Day Camera</th><th>Thermal Imaging System</th><th>Laser Range Finder (LRF)</th><th>Data Handling</th></tr>
+    <tr><td>Resolution</td><td>&gt;1280 X 720</td><td>&gt;640 X 480</td><td>N/A</td><td>Real-time HD video transmission</td></tr>
+    <tr><td>Zoom</td><td>30X Optical zoom</td><td>Optical/digital zoom</td><td>N/A</td><td>Onboard HD recording</td></tr>
+    <tr><td>Stabilization</td><td>Gimbal stabilized</td><td>Gimbal stabilized</td><td>N/A</td><td>On-screen display (OSD)</td></tr>
+    <tr><td>Pan/Tilt</td><td>360-degree pan and 90-degree</td><td>360-degree pan and 90-degree</td><td>N/A</td><td>Direct UAV-to-GCS communication</td></tr>
+    <tr><td>Spectral Range</td><td>N/A</td><td>8 - 14 micrometers/microns</td><td>5M to 2000M</td><td>N/A</td></tr>
+  </table>
+
+  <h2 class="sec right" style="font-size:28px;margin-top:14px">SECURE <b class="cy" style="color:var(--c)">DATA LINK</b></h2>
+  <div class="link">
+    <div class="sect"><div class="h"><svg viewBox="0 0 28 28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="6" y="12" width="16" height="12" rx="3"/><path d="M9 12V9a5 5 0 0 1 10 0v3"/></svg><div><small>SECTION - A</small><b>Encryption</b></div></div>
+      <div class="b"><div class="lab" style="margin-top:0">Link Security</div><div class="big">AES-256 <em>Encrypted</em></div><div class="lab">Encrypted uplink/downlink resistant to interception, protecting telemetry, command and video.</div></div></div>
+    <div class="sect"><div class="h"><svg viewBox="0 0 28 28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M3 14c3-8 6-8 8 0s5 8 8 0 3-6 6-3"/></svg><div><small>SECTION - B</small><b>Anti-Jam Resilience</b></div></div>
+      <div class="b"><div class="num"><b>01</b><div><b>Frequency Hopping</b>Anti-jamming spread-spectrum link</div></div><div class="num"><b>02</b><div><b>GPS-Denied Navigation</b>INS-only operating capability</div></div></div></div>
+    <div class="sect"><div class="h"><svg viewBox="0 0 28 28" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="4" y="6" width="20" height="14" rx="2"/><path d="M10 24h8M14 20v4"/></svg><div><small>SECTION - C</small><b>Ground Control</b></div></div>
+      <div class="b"><div class="num"><b>01</b><div><b>Live Telemetry &amp; Video</b>Real-time flight data, EO and IR feeds</div></div><div class="num"><b>02</b><div><b>Direct UAV-to-GCS</b>HD video, OSD and onboard recording</div></div></div></div>
+  </div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+
+<!-- ============ PAGE 4 : DEFENCE / HUMANITARIAN APPLICATIONS ============ -->
+<section class="page">
+  <div class="hdr"><div class="sysid">SYS-ID AIRAVAT-01 | CLASS UAS-HEAVY LIFT | REV 1.0</div><img class="logo" src="assets/logo.png" alt="SpaceGen Aviation"></div>
+  <h2 class="sec" style="margin-top:0">MISSION <b>APPLICATIONS</b></h2>
+  <div class="sub" style="margin-bottom:6px"><b>1 · Defence, emergency &amp; humanitarian operations</b>: one airframe, six mission families.</div>
+  <div class="ug" style="margin-top:12px">
+    <div class="uc"><div class="n">01</div><h4><span>HIGH-ALTITUDE</span>High-altitude logistics</h4><ul>
+      <li>Transport food, water and essential supplies.</li><li>Deliver batteries and equipment to remote posts.</li><li>Support troops in mountainous terrain.</li><li>Reduce dependence on difficult ground transportation.</li></ul></div>
+    <div class="uc cy"><div class="n">02</div><h4><span>MEDICAL</span>Medical evacuation support &amp; emergency delivery</h4><ul>
+      <li>Transport medical kits and emergency supplies.</li><li>Deliver blood products under validated temperature conditions.</li><li>Deliver emergency medical equipment.</li><li>Support disaster medical response.</li></ul></div>
+    <div class="uc cy"><div class="n">03</div><h4><span>FORWARD SUPPORT</span>Forward logistics support</h4><ul>
+      <li>Transport engineering equipment.</li><li>Move communication equipment.</li><li>Deliver power generators and field supplies.</li><li>Support temporary forward operating locations.</li></ul></div>
+    <div class="uc"><div class="n">04</div><h4><span>INFRASTRUCTURE</span>Surveillance infrastructure deployment</h4><ul>
+      <li>Transport portable surveillance systems.</li><li>Deploy communication relay equipment.</li><li>Position temporary monitoring sensors.</li><li>Carry environmental and meteorological instruments.</li></ul></div>
+    <div class="uc"><div class="n">05</div><h4><span>ENGINEERING</span>Military engineering operations</h4><ul>
+      <li>Transport lightweight bridge components.</li><li>Move field engineering equipment.</li><li>Carry cables and construction materials.</li><li>Support infrastructure restoration.</li></ul></div>
+    <div class="uc cy"><div class="n">06</div><h4><span>DISASTER RESPONSE</span>Disaster response &amp; firefighting</h4><ul>
+      <li>Carry firefighting equipment.</li><li>Deliver emergency supplies during floods.</li><li>Support landslide and earthquake response.</li><li>Transport rescue equipment to inaccessible areas.</li></ul></div>
+  </div>
+  <div class="note-box"><b>Note:</b> Medical evacuation support refers to the delivery of medical kits, blood products and emergency equipment. It is <b>not equivalent to carrying human casualties</b>. AIRAVAT is an unmanned cargo platform.</div>
+  <div class="strip">
+    <div><img src="assets/airavat.jpg" style="object-position:50% 40%" alt=""></div>
+    <div><img src="assets/airavat.jpg" style="object-position:20% 25%;transform:scale(1.9);transform-origin:20% 25%" alt=""></div>
+    <div><img src="assets/airavat.jpg" style="object-position:55% 80%;transform:scale(1.9);transform-origin:55% 70%" alt=""></div>
+  </div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+
+<!-- ============ PAGE 5 : COMMERCIAL ============ -->
+<section class="page">
+  <div class="hdr"><div class="sysid">SYS-ID AIRAVAT-01 | CLASS UAS-HEAVY LIFT | REV 1.0</div><img class="logo" src="assets/logo.png" alt="SpaceGen Aviation"></div>
+  <h2 class="sec right" style="margin-top:0">COMMERCIAL <b class="cy" style="color:var(--c)">APPLICATIONS</b></h2>
+  <div class="sub right"><b>2 · Industry and civil use</b>: 120 kg of cargo, anywhere the road ends.</div>
+  <div class="ug" style="margin-top:14px">
+    <div class="uc cy"><div class="n">01</div><h4><span>CONSTRUCTION</span>Construction &amp; infrastructure</h4><ul>
+      <li>Transport cement bags and construction materials.</li><li>Move tools and machinery components.</li><li>Supply materials to elevated construction locations.</li><li>Support bridges, dams and infrastructure projects.</li></ul></div>
+    <div class="uc"><div class="n">02</div><h4><span>MINING</span>Mining industry</h4><ul>
+      <li>Transport tools and spare parts.</li><li>Deliver safety equipment.</li><li>Move testing and inspection equipment.</li><li>Support remote mining operations.</li></ul></div>
+    <div class="uc"><div class="n">03</div><h4><span>AGRICULTURE</span>Agriculture &amp; plantations</h4><ul>
+      <li>Transport fertilizers and agricultural supplies.</li><li>Deliver equipment to inaccessible farms.</li><li>Support plantation logistics.</li><li>Transport harvested produce over difficult terrain.</li></ul></div>
+    <div class="uc cy"><div class="n">04</div><h4><span>ENERGY</span>Oil, gas &amp; offshore industries</h4><ul>
+      <li>Transport maintenance equipment.</li><li>Deliver emergency supplies.</li><li>Move spare parts to offshore installations.</li><li>Support remote pipeline inspection teams.</li></ul></div>
+    <div class="uc cy"><div class="n">05</div><h4><span>RELIEF</span>Disaster management</h4><ul>
+      <li>Deliver food and drinking water.</li><li>Transport generators and emergency equipment.</li><li>Supply isolated villages during floods.</li><li>Support rescue agencies.</li></ul></div>
+    <div class="uc"><div class="n">06</div><h4><span>INDUSTRY</span>Industrial logistics</h4><ul>
+      <li>Transport heavy components between facilities.</li><li>Support large manufacturing plants.</li><li>Move equipment across industrial campuses.</li><li>Support warehouse and plant operations.</li></ul></div>
+  </div>
+  <div class="strip" style="margin-top:18px;--h:300px">
+    <div><img src="assets/airavat.jpg" style="object-position:70% 35%;transform:scale(1.6);transform-origin:75% 30%" alt=""></div>
+    <div><img src="assets/airavat.jpg" style="object-position:40% 60%;transform:scale(1.6);transform-origin:45% 75%" alt=""></div>
+    <div><img src="assets/airavat.jpg" style="object-position:50% 50%" alt=""></div>
+  </div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+
+<!-- ============ PAGE 6 : CONTACT ============ -->
+<section class="page">
+  <div class="contact">
+    <img class="logo2" src="assets/logo.png" alt="SpaceGen Aviation">
+    <div class="bar"></div>
+    <div class="cu">CONTACT US</div>
+    <h1>SpaceGen Aviation Aerospace and Defence Private Limited</h1>
+    <p>Hyderabad</p>
+    <p class="web">www.spacegenaviation.com</p>
+    <p>9392991904</p>
+  </div>
+  <div class="ftr"><i>C</i> 2026 SpaceGen Aviation - AIRAVAT heavy-lift systems</div>
+</section>
+</body>
+</html>
